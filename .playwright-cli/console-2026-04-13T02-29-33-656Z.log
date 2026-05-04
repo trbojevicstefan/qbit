@@ -1,0 +1,170 @@
+[      30ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5173/src/App.tsx?t=1776046521609:0
+[ 1061702ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5173/src/App.tsx?t=1776046521609:0
+[ 1067785ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5173/src/App.tsx?t=1776048441370:0
+[ 2382781ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:21548
+[ 2382805ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/api/pet/wake:0
+[ 2382812ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/api/pet/wake:0
+[ 2397698ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/api/pet/wake:0
+[ 2401053ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:21548
+[ 2401075ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/api/pet/wake:0
+[ 2401076ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/api/pet/wake:0
+[ 2562216ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:21548
+[ 2562233ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/api/pet/wake:0
+[ 2562235ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/api/pet/wake:0
+[ 2604671ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:21548
+[ 2604680ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/api/pet/wake:0
+[ 2604688ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/api/pet/wake:0
+[ 2841722ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/api/pet/wake:0
+[ 2847228ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:21548
+[ 2847238ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/api/pet/wake:0
+[ 2847255ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/api/pet/wake:0
+[ 2847488ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:21548
+[ 2847511ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/api/pet/wake:0
+[ 2847513ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/api/pet/wake:0
+[ 2898059ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/api/pet/wake:0
+[ 2908021ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:21548
+[ 2908049ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/api/pet/wake:0
+[ 2908059ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/api/pet/wake:0
+[ 2952956ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/api/pet/wake:0
+[ 2957994ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:21548
+[ 2958007ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/api/pet/wake:0
+[ 2958017ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/api/pet/wake:0
+[31863394ms] [LOG] [vite] server connection lost. Polling for restart... @ http://127.0.0.1:5173/@vite/client:559
+[31865448ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/:0
+[31868493ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/:0
+[31871553ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/:0
+[31874608ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/:0
+[31876330ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:21548
+[33776890ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5173/src/App.tsx?t=1776081150465:0
+[33776897ms] [ERROR] [hmr] Failed to reload /src/App.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:5173/@vite/client:175
+[33881967ms] ReferenceError: VitalStatCard is not defined
+    at http://127.0.0.1:5173/src/App.tsx?t=1776081255498:1007:44
+    at Array.map (<anonymous>)
+    at App (http://127.0.0.1:5173/src/App.tsx?t=1776081255498:1006:121)
+    at renderWithHooks (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:11546:26)
+    at updateFunctionComponent (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:14580:28)
+    at beginWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:15922:22)
+    at HTMLUnknownElement.callCallback2 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3672:22)
+    at Object.invokeGuardedCallbackDev (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3697:24)
+    at invokeGuardedCallback (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3731:39)
+    at beginWork$1 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19763:15)
+[33881968ms] ReferenceError: VitalStatCard is not defined
+    at http://127.0.0.1:5173/src/App.tsx?t=1776081255498:1007:44
+    at Array.map (<anonymous>)
+    at App (http://127.0.0.1:5173/src/App.tsx?t=1776081255498:1006:121)
+    at renderWithHooks (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:11546:26)
+    at updateFunctionComponent (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:14580:28)
+    at beginWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:15922:22)
+    at HTMLUnknownElement.callCallback2 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3672:22)
+    at Object.invokeGuardedCallbackDev (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3697:24)
+    at invokeGuardedCallback (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3731:39)
+    at beginWork$1 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19763:15)
+[33881969ms] [ERROR] The above error occurred in the <App> component:
+
+    at App (http://127.0.0.1:5173/src/App.tsx?t=1776081255498:328:33)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:14029
+[33881969ms] ReferenceError: VitalStatCard is not defined
+    at http://127.0.0.1:5173/src/App.tsx?t=1776081255498:1007:44
+    at Array.map (<anonymous>)
+    at App (http://127.0.0.1:5173/src/App.tsx?t=1776081255498:1006:121)
+    at renderWithHooks (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:11546:26)
+    at updateFunctionComponent (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:14580:28)
+    at beginWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:15922:22)
+    at beginWork$1 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19751:22)
+    at performUnitOfWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19196:20)
+    at workLoopSync (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19135:13)
+    at renderRootSync (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19114:15)
+[33919241ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:21548
+[33919532ms] ReferenceError: VitalStatCard is not defined
+    at http://127.0.0.1:5173/src/App.tsx?t=1776081255498:1007:44
+    at Array.map (<anonymous>)
+    at App (http://127.0.0.1:5173/src/App.tsx?t=1776081255498:1006:121)
+    at renderWithHooks (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:11546:26)
+    at updateFunctionComponent (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:14580:28)
+    at beginWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:15922:22)
+    at HTMLUnknownElement.callCallback2 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3672:22)
+    at Object.invokeGuardedCallbackDev (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3697:24)
+    at invokeGuardedCallback (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3731:39)
+    at beginWork$1 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19763:15)
+[33919532ms] ReferenceError: VitalStatCard is not defined
+    at http://127.0.0.1:5173/src/App.tsx?t=1776081255498:1007:44
+    at Array.map (<anonymous>)
+    at App (http://127.0.0.1:5173/src/App.tsx?t=1776081255498:1006:121)
+    at renderWithHooks (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:11546:26)
+    at updateFunctionComponent (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:14580:28)
+    at beginWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:15922:22)
+    at HTMLUnknownElement.callCallback2 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3672:22)
+    at Object.invokeGuardedCallbackDev (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3697:24)
+    at invokeGuardedCallback (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3731:39)
+    at beginWork$1 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19763:15)
+[33919533ms] [ERROR] The above error occurred in the <App> component:
+
+    at App (http://127.0.0.1:5173/src/App.tsx?t=1776081255498:328:33)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:14029
+[33919533ms] ReferenceError: VitalStatCard is not defined
+    at http://127.0.0.1:5173/src/App.tsx?t=1776081255498:1007:44
+    at Array.map (<anonymous>)
+    at App (http://127.0.0.1:5173/src/App.tsx?t=1776081255498:1006:121)
+    at renderWithHooks (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:11546:26)
+    at updateFunctionComponent (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:14580:28)
+    at beginWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:15922:22)
+    at beginWork$1 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19751:22)
+    at performUnitOfWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19196:20)
+    at workLoopSync (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19135:13)
+    at renderRootSync (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19114:15)
+[33966147ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:21548
+[34058527ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:21548
+[34101002ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:21548
+[34173266ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:21548
+[34409935ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:21548
+[45134305ms] ReferenceError: StatusMeter is not defined
+    at http://127.0.0.1:5173/src/App.tsx?t=1776092507779:1748:50
+    at Array.map (<anonymous>)
+    at App (http://127.0.0.1:5173/src/App.tsx?t=1776092507779:1747:97)
+    at renderWithHooks (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:11546:26)
+    at updateFunctionComponent (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:14580:28)
+    at beginWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:15922:22)
+    at HTMLUnknownElement.callCallback2 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3672:22)
+    at Object.invokeGuardedCallbackDev (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3697:24)
+    at invokeGuardedCallback (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3731:39)
+    at beginWork$1 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19763:15)
+[45134307ms] ReferenceError: StatusMeter is not defined
+    at http://127.0.0.1:5173/src/App.tsx?t=1776092507779:1748:50
+    at Array.map (<anonymous>)
+    at App (http://127.0.0.1:5173/src/App.tsx?t=1776092507779:1747:97)
+    at renderWithHooks (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:11546:26)
+    at updateFunctionComponent (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:14580:28)
+    at beginWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:15922:22)
+    at HTMLUnknownElement.callCallback2 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3672:22)
+    at Object.invokeGuardedCallbackDev (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3697:24)
+    at invokeGuardedCallback (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3731:39)
+    at beginWork$1 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19763:15)
+[45134309ms] [ERROR] The above error occurred in the <App> component:
+
+    at App (http://127.0.0.1:5173/src/App.tsx?t=1776092507779:334:33)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:14029
+[45134309ms] ReferenceError: StatusMeter is not defined
+    at http://127.0.0.1:5173/src/App.tsx?t=1776092507779:1748:50
+    at Array.map (<anonymous>)
+    at App (http://127.0.0.1:5173/src/App.tsx?t=1776092507779:1747:97)
+    at renderWithHooks (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:11546:26)
+    at updateFunctionComponent (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:14580:28)
+    at beginWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:15922:22)
+    at beginWork$1 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19751:22)
+    at performUnitOfWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19196:20)
+    at workLoopSync (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19135:13)
+    at renderRootSync (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19114:15)
+[45158676ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:21548
+[45269342ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:21548
+[46266151ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:21548
+[46431866ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:21548
+[46467321ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:21548
+[46511542ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:21548
+[46557580ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:21548
+[46587116ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:21548

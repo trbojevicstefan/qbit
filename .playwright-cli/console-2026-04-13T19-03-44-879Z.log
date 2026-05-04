@@ -1,0 +1,346 @@
+[      92ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:21548
+[   59404ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:21548
+[  755397ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:21548
+[  755579ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:21548
+[ 4830918ms] TypeError: Cannot read properties of undefined (reading 'health')
+    at moodFromAnimation (http://127.0.0.1:5173/src/components/PixelPetStage.tsx?t=1776111855705:47:13)
+    at PixelPetStage (http://127.0.0.1:5173/src/components/PixelPetStage.tsx?t=1776111855705:980:16)
+    at renderWithHooks (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:11546:26)
+    at updateFunctionComponent (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:14580:28)
+    at beginWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:15922:22)
+    at HTMLUnknownElement.callCallback2 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3672:22)
+    at Object.invokeGuardedCallbackDev (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3697:24)
+    at invokeGuardedCallback (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3731:39)
+    at beginWork$1 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19763:15)
+    at performUnitOfWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19196:20)
+[ 4830920ms] TypeError: Cannot read properties of undefined (reading 'health')
+    at moodFromAnimation (http://127.0.0.1:5173/src/components/PixelPetStage.tsx?t=1776111855705:47:13)
+    at PixelPetStage (http://127.0.0.1:5173/src/components/PixelPetStage.tsx?t=1776111855705:980:16)
+    at renderWithHooks (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:11546:26)
+    at updateFunctionComponent (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:14580:28)
+    at beginWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:15922:22)
+    at HTMLUnknownElement.callCallback2 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3672:22)
+    at Object.invokeGuardedCallbackDev (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3697:24)
+    at invokeGuardedCallback (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3731:39)
+    at beginWork$1 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19763:15)
+    at performUnitOfWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19196:20)
+[ 4830922ms] [ERROR] The above error occurred in the <PixelPetStage> component:
+
+    at PixelPetStage (http://127.0.0.1:5173/src/components/PixelPetStage.tsx?t=1776111855705:954:3)
+    at div
+    at section
+    at main
+    at div
+    at App (http://127.0.0.1:5173/src/App.tsx?t=1776111757717:183:33)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:14029
+[ 4830921ms] TypeError: Cannot read properties of undefined (reading 'health')
+    at moodFromAnimation (http://127.0.0.1:5173/src/components/PixelPetStage.tsx?t=1776111855705:47:13)
+    at PixelPetStage (http://127.0.0.1:5173/src/components/PixelPetStage.tsx?t=1776111855705:980:16)
+    at renderWithHooks (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:11546:26)
+    at updateFunctionComponent (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:14580:28)
+    at beginWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:15922:22)
+    at beginWork$1 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19751:22)
+    at performUnitOfWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19196:20)
+    at workLoopSync (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19135:13)
+    at renderRootSync (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19114:15)
+    at recoverFromConcurrentError (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:18734:28)
+[ 4839226ms] TypeError: Cannot read properties of undefined (reading 'health')
+    at moodFromAnimation (http://127.0.0.1:5173/src/components/PixelPetStage.tsx?t=1776111863922:47:13)
+    at PixelPetStage (http://127.0.0.1:5173/src/components/PixelPetStage.tsx?t=1776111863922:987:16)
+    at renderWithHooks (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:11546:26)
+    at mountIndeterminateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:14924:21)
+    at beginWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:15912:22)
+    at HTMLUnknownElement.callCallback2 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3672:22)
+    at Object.invokeGuardedCallbackDev (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3697:24)
+    at invokeGuardedCallback (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3731:39)
+    at beginWork$1 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19763:15)
+    at performUnitOfWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19196:20)
+[ 4839229ms] TypeError: Cannot read properties of undefined (reading 'health')
+    at moodFromAnimation (http://127.0.0.1:5173/src/components/PixelPetStage.tsx?t=1776111863922:47:13)
+    at PixelPetStage (http://127.0.0.1:5173/src/components/PixelPetStage.tsx?t=1776111863922:987:16)
+    at renderWithHooks (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:11546:26)
+    at mountIndeterminateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:14924:21)
+    at beginWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:15912:22)
+    at HTMLUnknownElement.callCallback2 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3672:22)
+    at Object.invokeGuardedCallbackDev (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3697:24)
+    at invokeGuardedCallback (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3731:39)
+    at beginWork$1 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19763:15)
+    at performUnitOfWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19196:20)
+[ 4839231ms] [ERROR] The above error occurred in the <PixelPetStage> component:
+
+    at PixelPetStage (http://127.0.0.1:5173/src/components/PixelPetStage.tsx?t=1776111863922:961:3)
+    at div
+    at section
+    at main
+    at div
+    at App (http://127.0.0.1:5173/src/App.tsx?t=1776111757717:183:33)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:14029
+[ 4839231ms] TypeError: Cannot read properties of undefined (reading 'health')
+    at moodFromAnimation (http://127.0.0.1:5173/src/components/PixelPetStage.tsx?t=1776111863922:47:13)
+    at PixelPetStage (http://127.0.0.1:5173/src/components/PixelPetStage.tsx?t=1776111863922:987:16)
+    at renderWithHooks (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:11546:26)
+    at mountIndeterminateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:14924:21)
+    at beginWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:15912:22)
+    at beginWork$1 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19751:22)
+    at performUnitOfWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19196:20)
+    at workLoopSync (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19135:13)
+    at renderRootSync (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19114:15)
+    at recoverFromConcurrentError (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:18734:28)
+[ 4848820ms] TypeError: Cannot read properties of undefined (reading 'health')
+    at moodFromAnimation (http://127.0.0.1:5173/src/components/PixelPetStage.tsx?t=1776111873555:47:13)
+    at PixelPetStage (http://127.0.0.1:5173/src/components/PixelPetStage.tsx?t=1776111873555:1020:16)
+    at renderWithHooks (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:11546:26)
+    at mountIndeterminateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:14924:21)
+    at beginWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:15912:22)
+    at HTMLUnknownElement.callCallback2 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3672:22)
+    at Object.invokeGuardedCallbackDev (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3697:24)
+    at invokeGuardedCallback (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3731:39)
+    at beginWork$1 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19763:15)
+    at performUnitOfWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19196:20)
+[ 4848826ms] TypeError: Cannot read properties of undefined (reading 'health')
+    at moodFromAnimation (http://127.0.0.1:5173/src/components/PixelPetStage.tsx?t=1776111873555:47:13)
+    at PixelPetStage (http://127.0.0.1:5173/src/components/PixelPetStage.tsx?t=1776111873555:1020:16)
+    at renderWithHooks (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:11546:26)
+    at mountIndeterminateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:14924:21)
+    at beginWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:15912:22)
+    at HTMLUnknownElement.callCallback2 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3672:22)
+    at Object.invokeGuardedCallbackDev (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3697:24)
+    at invokeGuardedCallback (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3731:39)
+    at beginWork$1 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19763:15)
+    at performUnitOfWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19196:20)
+[ 4848829ms] [ERROR] The above error occurred in the <PixelPetStage> component:
+
+    at PixelPetStage (http://127.0.0.1:5173/src/components/PixelPetStage.tsx?t=1776111873555:994:3)
+    at div
+    at section
+    at main
+    at div
+    at App (http://127.0.0.1:5173/src/App.tsx?t=1776111757717:183:33)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:14029
+[ 4848828ms] TypeError: Cannot read properties of undefined (reading 'health')
+    at moodFromAnimation (http://127.0.0.1:5173/src/components/PixelPetStage.tsx?t=1776111873555:47:13)
+    at PixelPetStage (http://127.0.0.1:5173/src/components/PixelPetStage.tsx?t=1776111873555:1020:16)
+    at renderWithHooks (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:11546:26)
+    at mountIndeterminateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:14924:21)
+    at beginWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:15912:22)
+    at beginWork$1 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19751:22)
+    at performUnitOfWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19196:20)
+    at workLoopSync (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19135:13)
+    at renderRootSync (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19114:15)
+    at recoverFromConcurrentError (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:18734:28)
+[ 4870270ms] TypeError: Cannot read properties of undefined (reading 'health')
+    at moodFromAnimation (http://127.0.0.1:5173/src/components/PixelPetStage.tsx?t=1776111894905:47:13)
+    at PixelPetStage (http://127.0.0.1:5173/src/components/PixelPetStage.tsx?t=1776111894905:1032:16)
+    at renderWithHooks (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:11546:26)
+    at mountIndeterminateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:14924:21)
+    at beginWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:15912:22)
+    at HTMLUnknownElement.callCallback2 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3672:22)
+    at Object.invokeGuardedCallbackDev (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3697:24)
+    at invokeGuardedCallback (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3731:39)
+    at beginWork$1 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19763:15)
+    at performUnitOfWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19196:20)
+[ 4870277ms] TypeError: Cannot read properties of undefined (reading 'health')
+    at moodFromAnimation (http://127.0.0.1:5173/src/components/PixelPetStage.tsx?t=1776111894905:47:13)
+    at PixelPetStage (http://127.0.0.1:5173/src/components/PixelPetStage.tsx?t=1776111894905:1032:16)
+    at renderWithHooks (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:11546:26)
+    at mountIndeterminateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:14924:21)
+    at beginWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:15912:22)
+    at HTMLUnknownElement.callCallback2 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3672:22)
+    at Object.invokeGuardedCallbackDev (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3697:24)
+    at invokeGuardedCallback (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3731:39)
+    at beginWork$1 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19763:15)
+    at performUnitOfWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19196:20)
+[ 4870280ms] [ERROR] The above error occurred in the <PixelPetStage> component:
+
+    at PixelPetStage (http://127.0.0.1:5173/src/components/PixelPetStage.tsx?t=1776111894905:1006:3)
+    at div
+    at section
+    at main
+    at div
+    at App (http://127.0.0.1:5173/src/App.tsx?t=1776111757717:183:33)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:14029
+[ 4870279ms] TypeError: Cannot read properties of undefined (reading 'health')
+    at moodFromAnimation (http://127.0.0.1:5173/src/components/PixelPetStage.tsx?t=1776111894905:47:13)
+    at PixelPetStage (http://127.0.0.1:5173/src/components/PixelPetStage.tsx?t=1776111894905:1032:16)
+    at renderWithHooks (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:11546:26)
+    at mountIndeterminateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:14924:21)
+    at beginWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:15912:22)
+    at beginWork$1 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19751:22)
+    at performUnitOfWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19196:20)
+    at workLoopSync (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19135:13)
+    at renderRootSync (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19114:15)
+    at recoverFromConcurrentError (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:18734:28)
+[ 4895225ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:21548
+[ 4904444ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:21548
+[ 4904704ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:21548
+[ 4926495ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:21548
+[ 5181454ms] ReferenceError: Cannot access 'canAct' before initialization
+    at App (http://127.0.0.1:5173/src/App.tsx?t=1776112206151:238:7)
+    at renderWithHooks (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:11546:26)
+    at mountIndeterminateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:14924:21)
+    at beginWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:15912:22)
+    at HTMLUnknownElement.callCallback2 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3672:22)
+    at Object.invokeGuardedCallbackDev (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3697:24)
+    at invokeGuardedCallback (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3731:39)
+    at beginWork$1 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19763:15)
+    at performUnitOfWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19196:20)
+    at workLoopSync (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19135:13)
+[ 5181454ms] ReferenceError: Cannot access 'canAct' before initialization
+    at App (http://127.0.0.1:5173/src/App.tsx?t=1776112206151:238:7)
+    at renderWithHooks (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:11546:26)
+    at mountIndeterminateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:14924:21)
+    at beginWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:15912:22)
+    at HTMLUnknownElement.callCallback2 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3672:22)
+    at Object.invokeGuardedCallbackDev (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3697:24)
+    at invokeGuardedCallback (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3731:39)
+    at beginWork$1 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19763:15)
+    at performUnitOfWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19196:20)
+    at workLoopSync (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19135:13)
+[ 5181456ms] [ERROR] The above error occurred in the <App> component:
+
+    at App (http://127.0.0.1:5173/src/App.tsx?t=1776112206151:183:33)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:14029
+[ 5181456ms] ReferenceError: Cannot access 'canAct' before initialization
+    at App (http://127.0.0.1:5173/src/App.tsx?t=1776112206151:238:7)
+    at renderWithHooks (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:11546:26)
+    at mountIndeterminateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:14924:21)
+    at beginWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:15912:22)
+    at beginWork$1 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19751:22)
+    at performUnitOfWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19196:20)
+    at workLoopSync (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19135:13)
+    at renderRootSync (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19114:15)
+    at recoverFromConcurrentError (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:18734:28)
+    at performSyncWorkOnRoot (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:18877:28)
+[ 5224929ms] ReferenceError: Cannot access 'canAct' before initialization
+    at App (http://127.0.0.1:5173/src/App.tsx?t=1776112206151:238:7)
+    at renderWithHooks (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:11546:26)
+    at mountIndeterminateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:14924:21)
+    at beginWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:15912:22)
+    at HTMLUnknownElement.callCallback2 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3672:22)
+    at Object.invokeGuardedCallbackDev (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3697:24)
+    at invokeGuardedCallback (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3731:39)
+    at beginWork$1 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19763:15)
+    at performUnitOfWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19196:20)
+    at workLoopSync (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19135:13)
+[ 5224929ms] ReferenceError: Cannot access 'canAct' before initialization
+    at App (http://127.0.0.1:5173/src/App.tsx?t=1776112206151:238:7)
+    at renderWithHooks (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:11546:26)
+    at mountIndeterminateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:14924:21)
+    at beginWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:15912:22)
+    at HTMLUnknownElement.callCallback2 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3672:22)
+    at Object.invokeGuardedCallbackDev (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3697:24)
+    at invokeGuardedCallback (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3731:39)
+    at beginWork$1 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19763:15)
+    at performUnitOfWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19196:20)
+    at workLoopSync (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19135:13)
+[ 5224930ms] [ERROR] The above error occurred in the <App> component:
+
+    at App (http://127.0.0.1:5173/src/App.tsx?t=1776112206151:183:33)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:14029
+[ 5224929ms] ReferenceError: Cannot access 'canAct' before initialization
+    at App (http://127.0.0.1:5173/src/App.tsx?t=1776112206151:238:7)
+    at renderWithHooks (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:11546:26)
+    at mountIndeterminateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:14924:21)
+    at beginWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:15912:22)
+    at beginWork$1 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19751:22)
+    at performUnitOfWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19196:20)
+    at workLoopSync (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19135:13)
+    at renderRootSync (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19114:15)
+    at recoverFromConcurrentError (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:18734:28)
+    at performSyncWorkOnRoot (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:18877:28)
+[ 5230095ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:21548
+[ 5230109ms] ReferenceError: Cannot access 'canAct' before initialization
+    at App (http://127.0.0.1:5173/src/App.tsx?t=1776112249692:238:7)
+    at renderWithHooks (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:11546:26)
+    at mountIndeterminateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:14924:21)
+    at beginWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:15912:22)
+    at HTMLUnknownElement.callCallback2 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3672:22)
+    at Object.invokeGuardedCallbackDev (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3697:24)
+    at invokeGuardedCallback (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3731:39)
+    at beginWork$1 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19763:15)
+    at performUnitOfWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19196:20)
+    at workLoopSync (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19135:13)
+[ 5230111ms] ReferenceError: Cannot access 'canAct' before initialization
+    at App (http://127.0.0.1:5173/src/App.tsx?t=1776112249692:238:7)
+    at renderWithHooks (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:11546:26)
+    at mountIndeterminateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:14924:21)
+    at beginWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:15912:22)
+    at HTMLUnknownElement.callCallback2 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3672:22)
+    at Object.invokeGuardedCallbackDev (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3697:24)
+    at invokeGuardedCallback (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3731:39)
+    at beginWork$1 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19763:15)
+    at performUnitOfWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19196:20)
+    at workLoopSync (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19135:13)
+[ 5230109ms] [ERROR] The above error occurred in the <App> component:
+
+    at App (http://127.0.0.1:5173/src/App.tsx?t=1776112249692:183:33)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:14029
+[ 5230112ms] ReferenceError: Cannot access 'canAct' before initialization
+    at App (http://127.0.0.1:5173/src/App.tsx?t=1776112249692:238:7)
+    at renderWithHooks (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:11546:26)
+    at mountIndeterminateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:14924:21)
+    at beginWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:15912:22)
+    at beginWork$1 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19751:22)
+    at performUnitOfWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19196:20)
+    at workLoopSync (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19135:13)
+    at renderRootSync (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19114:15)
+    at recoverFromConcurrentError (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:18734:28)
+    at performConcurrentWorkOnRoot (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:18682:30)
+[ 5230333ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:21548
+[ 5230345ms] ReferenceError: Cannot access 'canAct' before initialization
+    at App (http://127.0.0.1:5173/src/App.tsx?t=1776112249692:238:7)
+    at renderWithHooks (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:11546:26)
+    at mountIndeterminateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:14924:21)
+    at beginWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:15912:22)
+    at HTMLUnknownElement.callCallback2 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3672:22)
+    at Object.invokeGuardedCallbackDev (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3697:24)
+    at invokeGuardedCallback (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3731:39)
+    at beginWork$1 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19763:15)
+    at performUnitOfWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19196:20)
+    at workLoopSync (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19135:13)
+[ 5230346ms] ReferenceError: Cannot access 'canAct' before initialization
+    at App (http://127.0.0.1:5173/src/App.tsx?t=1776112249692:238:7)
+    at renderWithHooks (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:11546:26)
+    at mountIndeterminateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:14924:21)
+    at beginWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:15912:22)
+    at HTMLUnknownElement.callCallback2 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3672:22)
+    at Object.invokeGuardedCallbackDev (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3697:24)
+    at invokeGuardedCallback (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:3731:39)
+    at beginWork$1 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19763:15)
+    at performUnitOfWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19196:20)
+    at workLoopSync (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19135:13)
+[ 5230345ms] [ERROR] The above error occurred in the <App> component:
+
+    at App (http://127.0.0.1:5173/src/App.tsx?t=1776112249692:183:33)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:14029
+[ 5230346ms] ReferenceError: Cannot access 'canAct' before initialization
+    at App (http://127.0.0.1:5173/src/App.tsx?t=1776112249692:238:7)
+    at renderWithHooks (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:11546:26)
+    at mountIndeterminateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:14924:21)
+    at beginWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:15912:22)
+    at beginWork$1 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19751:22)
+    at performUnitOfWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19196:20)
+    at workLoopSync (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19135:13)
+    at renderRootSync (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:19114:15)
+    at recoverFromConcurrentError (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:18734:28)
+    at performConcurrentWorkOnRoot (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:18682:30)
+[ 5242191ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:21548
+[ 5242430ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:21548
+[ 6197140ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:21548
+[ 6197383ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:21548

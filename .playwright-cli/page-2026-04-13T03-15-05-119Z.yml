@@ -1,0 +1,6 @@
+- main [ref=e3]:
+  - generic [ref=e4]:
+    - generic [ref=e5]: App needs attention
+    - generic [ref=e6]: The nursery did not boot cleanly.
+    - paragraph [ref=e7]: Failed to fetch
+    - button "Retry boot" [ref=e8]

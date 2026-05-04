@@ -1,0 +1,196 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]: Project Hatchling
+      - heading "Byteling Nursery" [level=1] [ref=e7]
+      - paragraph [ref=e8]: Local-first companion pet. Deterministic state. Warm personality.
+    - generic [ref=e9]:
+      - generic [ref=e12]: Syncing
+      - generic [ref=e13]:
+        - generic [ref=e14]: Need
+        - strong [ref=e15]: Balanced
+      - generic [ref=e16]:
+        - generic [ref=e17]: Temperament
+        - strong [ref=e18]: balanced
+      - generic [ref=e19]:
+        - generic [ref=e20]: Stage
+        - strong [ref=e21]: Egg
+      - generic [ref=e22]:
+        - generic [ref=e23]: Care
+        - strong [ref=e24]: steady
+      - generic [ref=e25]:
+        - generic [ref=e26]: Speech cap
+        - strong [ref=e27]: 3 words
+      - generic [ref=e28]:
+        - generic [ref=e29]: Model
+        - combobox "Model" [ref=e30]:
+          - option "Fallback rules" [selected]
+      - button "Enable alerts" [ref=e31] [cursor=pointer]
+      - button "Sound on" [ref=e32] [cursor=pointer]
+      - button "Customize" [ref=e33] [cursor=pointer]
+      - group "Avatar version" [ref=e34]:
+        - button "Avatar V1" [ref=e35] [cursor=pointer]
+        - button "Avatar V2" [ref=e36] [cursor=pointer]
+  - main [ref=e37]:
+    - generic [ref=e38]:
+      - generic [ref=e39]:
+        - generic [ref=e40]:
+          - generic [ref=e41]: Pet ID demo_hatchling
+          - generic [ref=e42]: Session demo
+          - generic [ref=e43]: Room Nursery
+          - generic [ref=e44]: Age ~1 years
+          - generic [ref=e45]: Growth egg-1
+          - generic [ref=e46]: Body shell only
+        - heading "Byteling level 1" [level=2] [ref=e47]:
+          - text: Byteling
+          - generic [ref=e48]: level 1
+        - paragraph [ref=e49]: Player is caring for a egg hatchling with 0 trust and 70 mood.
+      - button "Click to pat Qbit. Double-click to get a tiny gesture. Drag items here to use them." [ref=e51] [cursor=pointer]
+      - generic "Inventory tray" [ref=e55]:
+        - generic [ref=e56]:
+          - generic [ref=e57]: Inventory
+          - strong [ref=e58]: Drag an item onto Byteling
+        - generic [ref=e59]:
+          - button "Warm Shell Egg warmth" [ref=e60]:
+            - img [ref=e62]
+            - generic [ref=e67]:
+              - strong [ref=e68]: Warm Shell
+              - generic [ref=e69]: Egg warmth
+          - button "Heart Pat Comfort" [ref=e70]:
+            - img [ref=e72]
+            - generic [ref=e76]:
+              - strong [ref=e77]: Heart Pat
+              - generic [ref=e78]: Comfort
+      - generic [ref=e79]:
+        - generic [ref=e80]: Byteling says
+        - paragraph [ref=e81]: This hatchling is waiting for a first connection.
+      - generic [ref=e82]:
+        - generic [ref=e83]: Talk to Byteling
+        - generic [ref=e84]:
+          - textbox "Talk to Byteling" [ref=e85]:
+            - /placeholder: Say something short and warm...
+          - button "Send" [disabled] [ref=e86]
+        - paragraph [ref=e87]: Using fallback. Responses stay capped at 3 words for this level.
+    - complementary [ref=e88]:
+      - generic [ref=e89]:
+        - generic [ref=e90]:
+          - heading "Status" [level=3] [ref=e91]
+          - generic [ref=e92]: 0%
+        - generic [ref=e93]:
+          - generic [ref=e95]:
+            - generic [ref=e96]: Hunger
+            - generic [ref=e97]: 40%
+          - generic [ref=e101]:
+            - generic [ref=e102]: Energy
+            - generic [ref=e103]: 82%
+          - generic [ref=e107]:
+            - generic [ref=e108]: Hygiene
+            - generic [ref=e109]: 100%
+          - generic [ref=e113]:
+            - generic [ref=e114]: Mood
+            - generic [ref=e115]: 70%
+          - generic [ref=e119]:
+            - generic [ref=e120]: Curiosity
+            - generic [ref=e121]: 18%
+          - generic [ref=e125]:
+            - generic [ref=e126]: Trust
+            - generic [ref=e127]: 0%
+        - generic [ref=e129]:
+          - generic [ref=e130]: XP 0 / 25
+          - generic [ref=e131]: Next Infant
+      - generic [ref=e132]:
+        - generic [ref=e133]:
+          - heading "Actions" [level=3] [ref=e134]
+          - generic [ref=e135]: Ready
+        - generic [ref=e136]:
+          - button "Feed Stage meal" [ref=e137] [cursor=pointer]:
+            - generic [ref=e138]: Fe
+            - generic [ref=e139]:
+              - generic [ref=e140]: Feed
+              - generic [ref=e141]: Stage meal
+          - button "Sleep Blanket" [ref=e142] [cursor=pointer]:
+            - generic [ref=e143]: Sl
+            - generic [ref=e144]:
+              - generic [ref=e145]: Sleep
+              - generic [ref=e146]: Blanket
+          - button "Clean Soap Bubble" [ref=e147] [cursor=pointer]:
+            - generic [ref=e148]: Cl
+            - generic [ref=e149]:
+              - generic [ref=e150]: Clean
+              - generic [ref=e151]: Soap Bubble
+          - button "Teach Flash Card" [ref=e152] [cursor=pointer]:
+            - generic [ref=e153]: Le
+            - generic [ref=e154]:
+              - generic [ref=e155]: Teach
+              - generic [ref=e156]: Flash Card
+          - button "Play Toy Block" [ref=e157] [cursor=pointer]:
+            - generic [ref=e158]: Pl
+            - generic [ref=e159]:
+              - generic [ref=e160]: Play
+              - generic [ref=e161]: Toy Block
+          - button "Pat Heart Pat" [ref=e162] [cursor=pointer]:
+            - generic [ref=e163]: Pa
+            - generic [ref=e164]:
+              - generic [ref=e165]: Pat
+              - generic [ref=e166]: Heart Pat
+          - button "Talk Say hello" [ref=e167] [cursor=pointer]:
+            - generic [ref=e168]: Ta
+            - generic [ref=e169]:
+              - generic [ref=e170]: Talk
+              - generic [ref=e171]: Say hello
+          - button "Items Rituals" [ref=e172] [cursor=pointer]:
+            - generic [ref=e173]: It
+            - generic [ref=e174]:
+              - generic [ref=e175]: Items
+              - generic [ref=e176]: Rituals
+        - generic [ref=e177]:
+          - generic [ref=e178]:
+            - strong [ref=e179]: Talk
+            - generic [ref=e180]: Pick a way to do it
+          - button "Round Earth Topic" [ref=e181] [cursor=pointer]:
+            - strong [ref=e182]: Round Earth
+            - generic [ref=e183]: Topic
+          - button "Computers Topic" [ref=e184] [cursor=pointer]:
+            - strong [ref=e185]: Computers
+            - generic [ref=e186]: Topic
+          - button "LangChain Topic" [ref=e187] [cursor=pointer]:
+            - strong [ref=e188]: LangChain
+            - generic [ref=e189]: Topic
+          - button "Say hello Use chat box" [ref=e190] [cursor=pointer]:
+            - strong [ref=e191]: Say hello
+            - generic [ref=e192]: Use chat box
+      - generic [ref=e193]:
+        - generic [ref=e194]:
+          - heading "Sessions" [level=3] [ref=e195]
+          - generic [ref=e196]: 0 saved
+        - generic [ref=e197]:
+          - button "Save version" [disabled] [ref=e198]
+          - generic [ref=e199]: Autosaves current session. Versions are manual checkpoints.
+        - paragraph [ref=e201]: This session will appear here after the first save.
+        - generic [ref=e202]:
+          - generic [ref=e203]: Recent versions
+          - paragraph [ref=e204]: Use Save version when you want a restore point outside autosave.
+      - generic [ref=e205]:
+        - generic [ref=e206]:
+          - heading "Growth Lab" [level=3] [ref=e207]
+          - generic [ref=e208]: 0 drafts
+        - generic [ref=e209]:
+          - generic [ref=e210]:
+            - text: Code growth
+            - textbox "Code growth" [disabled] [ref=e211]: Make one small, reversible code change that helps Byteling grow over time.
+          - button "Draft growth" [disabled] [ref=e212]
+        - paragraph [ref=e214]: No code growth drafts yet.
+    - generic [ref=e215]:
+      - generic [ref=e216]:
+        - heading "Memory" [level=3] [ref=e217]
+        - generic [ref=e218]: 1 events in this view
+      - generic [ref=e219]:
+        - generic [ref=e220]:
+          - generic [ref=e221]: Latest note
+          - paragraph [ref=e222]: The nursery is ready.
+        - list [ref=e223]:
+          - listitem [ref=e224]:
+            - generic [ref=e225]:
+              - strong [ref=e226]: New hatchling created
+              - generic [ref=e227]: 10:18 PM
+            - paragraph [ref=e228]: The nursery is ready.

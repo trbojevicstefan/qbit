@@ -1,0 +1,157 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - img [ref=e7]
+      - generic [ref=e19]:
+        - heading "BYTELING_OS.v2" [level=1] [ref=e20]
+        - generic [ref=e21]:
+          - generic [ref=e22]: "LVL: 18"
+          - generic [ref=e23]: "XP: 100/154"
+          - generic [ref=e24]: "STAGE: COMPANION"
+    - generic [ref=e25]: "!! CRITICAL NEEDS !!"
+  - main [ref=e26]:
+    - complementary [ref=e27]:
+      - generic [ref=e29]:
+        - generic [ref=e30]:
+          - img [ref=e31]
+          - generic [ref=e33]: HUNGER
+        - generic [ref=e34]: 52%
+      - generic [ref=e47]:
+        - generic [ref=e48]:
+          - img [ref=e49]
+          - generic [ref=e51]: ENERGY
+        - generic [ref=e52]: 82%
+      - generic [ref=e65]:
+        - generic [ref=e66]:
+          - img [ref=e67]
+          - generic [ref=e69]: FUN
+        - generic [ref=e70]: 100%
+      - generic [ref=e83]:
+        - generic [ref=e84]:
+          - img [ref=e85]
+          - generic [ref=e88]: HYGIENE
+        - generic [ref=e89]: 93%
+      - generic [ref=e101]:
+        - generic [ref=e102]: ACTIVE_ITEMS
+        - generic [ref=e103]:
+          - generic [ref=e106]: HEART PAT
+          - generic [ref=e109]: MILK BOTTLE
+          - generic [ref=e112]: BLANKET
+          - generic [ref=e115]: RATTLE
+          - generic [ref=e118]: SOFT FOOD BOWL
+      - generic [ref=e119]:
+        - generic [ref=e120]: SYSTEM_LOGS
+        - generic [ref=e121]:
+          - generic [ref=e122]:
+            - generic [ref=e123]: "[21:03]"
+            - text: "RECENT MEMORIES: RECENT MEMORIES: RECENT MEMORIES: RECENT MEMORIES: RECENT MEMORIES: RECENT MEMORIES: RECENT MEMORIES..."
+          - generic [ref=e124]:
+            - generic [ref=e125]: "[21:03]"
+            - text: "RECENT MEMORIES: RECENT MEMORIES: RECENT MEMORIES: RECENT MEMORIES: RECENT MEMORIES: RECENT MEMORIES: RECENT MEMORIES..."
+          - generic [ref=e126]:
+            - generic [ref=e127]: "[21:03]"
+            - text: SYSTEM INITIALIZED
+    - generic [ref=e128]:
+      - generic [ref=e129]:
+        - generic [ref=e130]: Glimmer
+        - generic [ref=e131]: "ROOM: NURSERY"
+      - generic [ref=e132]:
+        - button "REFRESH" [ref=e133] [cursor=pointer]
+        - button "SNAPSHOT" [ref=e134] [cursor=pointer]
+        - button "SETTINGS" [ref=e135] [cursor=pointer]
+      - button "Nursery Companion Pixel fallback base shell craving THINK Y critical learning" [ref=e137]:
+        - generic:
+          - generic: Nursery
+          - generic:
+            - generic: Companion
+            - generic: Pixel fallback
+            - generic: base shell
+        - generic: craving
+        - generic:
+          - generic: THINK
+          - generic: "Y"
+        - img [ref=e140]
+        - generic:
+          - generic: critical
+          - generic: learning
+      - generic [ref=e163]:
+        - generic [ref=e164]: MEMORY_BUFFER
+        - generic [ref=e165]: Used heart pat | Rested for a while | Listened to the player | Used soft food bowl | Had a bath; Needs drifted a little while the app was closed.; Glimmer has been waiting 61 minutes and wants a lesson or a project note.; Glimmer responded to soft food bowl.; Glimmer responded to heart pat.; Needs drifted a little while the app was closed.; Glimmer has been waiting 481 minutes and wants a lesson or a project note.; The hatchling had a burst of energy; The hatchling became a companion.; The hatchling settled down and recovered energy.; Glimmer responded to soft food bowl.; Glimmer responded to story book.; The hatchling settled into the attention.; The hatchling settled into the attention.; A lesson nudged the hatchling forward.; The hatchling nodded, moved its mouth, and gestured with both hands.; The hatchling settled down and recovered energy.; A lesson nudged the hatchling forward.; Companion stage cannot use rattle yet.; Glimmer responded to soft food bowl.; Glimmer has been waiting 30 minutes and wants a lesson or a project note.; Glimmer has been waiting 60 minutes and wants a lesson or a project note.; Glimmer has been waiting 120 minutes and wants a lesson or a project note.; Glimmer has been waiting 180 minutes and wants a lesson or a project note.; The hatchling settled into the attention.; The hatchling settled into the attention.; The hatchling settled into the attention.; The hatchling nodded, moved its mouth, and gestured with both hands.; Glimmer responded to soft food bowl.; The hatchling settled into the attention.; The hatchling is clean again.; Glimmer has been waiting 30 minutes and wants a lesson or a project note.; Glimmer has been waiting 60 minutes and wants a lesson or a project note.; The hatchling settled into the attention.; The hatchling settled into the attention.; Companion stage cannot use milk_bottle yet.; The hatchling nodded, moved its mouth, and gestured with both hands.; The hatchling settled into the attention.; The hatchling settled into the attention.; The hatchling settled into the attention.; The hatchling nodded, moved its mouth, and gestured with both hands.; The hatchling settled into the attention.; The hatchling settled into the attention.; The hatchling nodded, moved its mouth, and gestured with both hands.; Glimmer has been waiting 30 minutes and wants a lesson or a project note.; Needs drifted a little while the app was closed.; Glimmer has been waiting 183 minutes and wants a lesson or a project note.
+        - generic [ref=e166]:
+          - generic [ref=e167]:
+            - generic [ref=e168]: PROACTIVE_ATTENTION
+            - generic [ref=e169]: Lesson spark
+          - generic [ref=e170]:
+            - generic [ref=e171]: OFFLINE_DECAY
+            - generic [ref=e172]: Time passed for 127 minutes
+          - generic [ref=e173]:
+            - generic [ref=e174]: PROACTIVE_ATTENTION
+            - generic [ref=e175]: Lesson spark
+          - generic [ref=e176]:
+            - generic [ref=e177]: TALK
+            - generic [ref=e178]: Listened to the player
+  - generic [ref=e179]:
+    - generic:
+      - textbox "TYPE MESSAGE TO BYTELING..." [ref=e181]
+      - button "TALK" [disabled] [ref=e182]
+    - generic [ref=e183]:
+      - button "Heart Pat" [ref=e184]:
+        - img [ref=e186]
+        - generic [ref=e190]: Heart Pat
+      - button "Milk Bottle" [ref=e191]:
+        - img [ref=e193]
+        - generic [ref=e198]: Milk Bottle
+      - button "Blanket" [ref=e199]:
+        - img [ref=e201]
+        - generic [ref=e205]: Blanket
+      - button "Rattle" [ref=e206]:
+        - img [ref=e208]
+        - generic [ref=e211]: Rattle
+      - button "Soft Food Bowl" [ref=e212]:
+        - img [ref=e214]
+        - generic [ref=e218]: Soft Food Bowl
+      - button "Toy Block" [ref=e219]:
+        - img [ref=e221]
+        - generic [ref=e225]: Toy Block
+      - button "Soap Bubble" [ref=e226]:
+        - img [ref=e228]
+        - generic [ref=e233]: Soap Bubble
+      - button "Flash Card" [ref=e234]:
+        - img [ref=e236]
+        - generic [ref=e240]: Flash Card
+      - button "Story Book" [ref=e241]:
+        - img [ref=e243]
+        - generic [ref=e249]: Story Book
+      - button "Puzzle Piece" [ref=e250]:
+        - img [ref=e252]
+        - generic [ref=e255]: Puzzle Piece
+      - button "Memory Journal" [ref=e256]:
+        - img [ref=e258]
+        - generic [ref=e263]: Memory Journal
+      - button "Study Desk" [ref=e264]:
+        - img [ref=e266]
+        - generic [ref=e271]: Study Desk
+      - button "Weighted Blanket" [ref=e272]:
+        - img [ref=e274]
+        - generic [ref=e280]: Weighted Blanket
+  - contentinfo [ref=e281]:
+    - button "FEED 1" [ref=e282]:
+      - img [ref=e284]
+      - generic [ref=e286]: FEED
+      - generic [ref=e287]: "1"
+    - button "WASH 2" [ref=e288]:
+      - img [ref=e290]
+      - generic [ref=e293]: WASH
+      - generic [ref=e294]: "2"
+    - button "PET 3" [ref=e295]:
+      - img [ref=e297]
+      - generic [ref=e299]: PET
+      - generic [ref=e300]: "3"
+    - button "TRAIN 4" [ref=e301]:
+      - img [ref=e303]
+      - generic [ref=e305]: TRAIN
+      - generic [ref=e306]: "4"
+    - button "REST 5" [ref=e307]:
+      - img [ref=e309]
+      - generic [ref=e311]: REST
+      - generic [ref=e312]: "5"

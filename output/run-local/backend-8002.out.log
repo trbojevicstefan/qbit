@@ -1,0 +1,17 @@
+INFO:     127.0.0.1:50166 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:15892 - "OPTIONS /api/pet/memory HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:4659 - "OPTIONS /api/pet/wake HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:48745 - "OPTIONS /api/pet/memory HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:4659 - "OPTIONS /api/pet/wake HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:44553 - "OPTIONS /api/pet/wake HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:8112 - "OPTIONS /api/pet/memory HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:8112 - "OPTIONS /api/pet/wake HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:44553 - "OPTIONS /api/pet/memory HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:44553 - "OPTIONS /api/pet/wake HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:8112 - "OPTIONS /api/pet/memory HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:8112 - "OPTIONS /api/pet/wake HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:44553 - "OPTIONS /api/pet/memory HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:44553 - "OPTIONS /api/pet/wake HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:8112 - "OPTIONS /api/pet/memory HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:8112 - "OPTIONS /api/pet/wake HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:44553 - "OPTIONS /api/pet/memory HTTP/1.1" 400 Bad Request

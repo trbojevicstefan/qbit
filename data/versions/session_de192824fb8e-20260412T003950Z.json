@@ -1,0 +1,1372 @@
+{
+  "session_id": "session_de192824fb8e",
+  "session_started_at": "2026-04-11T23:46:13.997497Z",
+  "state": {
+    "pet_id": "pet_10a4e51cd7fc",
+    "pet_name": "Glimmer",
+    "species": "Byteling",
+    "player_name": "Stefan",
+    "player_role": "caregiver",
+    "business_role": "CEO",
+    "company_name": "Qbit",
+    "project_name": "qbit",
+    "body_color": "#ec840e",
+    "eye_shape": "sleepy",
+    "profile_completed": true,
+    "growth_stage": "Toddler",
+    "level": 8,
+    "xp": 3,
+    "hunger": 61,
+    "energy": 77,
+    "hygiene": 100,
+    "curiosity": 100,
+    "mood": 97,
+    "trust": 100,
+    "health": 95,
+    "focus": 0,
+    "vocabulary_level": 17,
+    "knowledge_level": 17,
+    "bond_level": 15,
+    "current_room": "Nursery",
+    "unlocked_skills": [
+      "soothe",
+      "bond",
+      "play",
+      "copy"
+    ],
+    "unlocked_items": [
+      "milk_bottle",
+      "blanket",
+      "rattle",
+      "soft_food_bowl",
+      "toy_block",
+      "soap_bubble"
+    ],
+    "memory_summary": "Listened to the player | Shared a comforting pat | Had a bath | Learned about the player | Reached level 8",
+    "last_seen_at": "2026-04-12T00:39:29.311986Z",
+    "last_care_at": "2026-04-12T00:32:33.087895Z",
+    "attention_prompt_level": 0,
+    "life_state": "alive",
+    "died_at": null,
+    "death_reason": null
+  },
+  "events": [
+    {
+      "event_id": "event_de8237dc9db7",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-11T23:46:40.254696Z"
+    },
+    {
+      "event_id": "event_de7908b75882",
+      "kind": "sleep",
+      "title": "Rested for a while",
+      "detail": "The hatchling settled down and recovered energy.",
+      "created_at": "2026-04-11T23:46:43.484388Z"
+    },
+    {
+      "event_id": "event_fa62b972c983",
+      "kind": "too_restful",
+      "title": "Already rested",
+      "detail": "The hatchling did not need sleep yet.",
+      "created_at": "2026-04-11T23:46:46.832173Z"
+    },
+    {
+      "event_id": "event_ea6a235af912",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-11T23:46:50.295210Z"
+    },
+    {
+      "event_id": "event_866862be0c49",
+      "kind": "too_early_to_learn",
+      "title": "Learning was too hard right now",
+      "detail": "The hatchling is not ready for lessons yet.",
+      "created_at": "2026-04-11T23:47:01.537501Z"
+    },
+    {
+      "event_id": "event_c4e67c1d5dd3",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-11T23:47:05.631138Z"
+    },
+    {
+      "event_id": "event_fdd9c906764e",
+      "kind": "play",
+      "title": "Played together",
+      "detail": "The hatchling had a burst of energy.",
+      "created_at": "2026-04-11T23:47:09.149972Z"
+    },
+    {
+      "event_id": "event_7515c6105a3c",
+      "kind": "pat",
+      "title": "Shared a comforting pat",
+      "detail": "The hatchling settled into the attention.",
+      "created_at": "2026-04-11T23:47:12.778350Z"
+    },
+    {
+      "event_id": "event_f03845ad0191",
+      "kind": "play",
+      "title": "Played together",
+      "detail": "The hatchling had a burst of energy.",
+      "created_at": "2026-04-11T23:47:16.654146Z"
+    },
+    {
+      "event_id": "event_7d5523f4c5c1",
+      "kind": "pat",
+      "title": "Shared a comforting pat",
+      "detail": "The hatchling settled into the attention.",
+      "created_at": "2026-04-11T23:47:20.426137Z"
+    },
+    {
+      "event_id": "event_f7414692198f",
+      "kind": "play",
+      "title": "Played together",
+      "detail": "The hatchling had a burst of energy.",
+      "created_at": "2026-04-11T23:47:24.406221Z"
+    },
+    {
+      "event_id": "event_49e78fd5ee80",
+      "kind": "growth",
+      "title": "Reached level 2",
+      "detail": "The hatchling became a infant.",
+      "created_at": "2026-04-11T23:47:24.406338Z"
+    },
+    {
+      "event_id": "event_01b265a6357b",
+      "kind": "sleep",
+      "title": "Rested for a while",
+      "detail": "The hatchling settled down and recovered energy.",
+      "created_at": "2026-04-11T23:47:29.807541Z"
+    },
+    {
+      "event_id": "event_dcf99068f3ae",
+      "kind": "feed",
+      "title": "Used milk bottle",
+      "detail": "Byteling responded to milk bottle.",
+      "created_at": "2026-04-11T23:47:33.899129Z"
+    },
+    {
+      "event_id": "event_88b58d422f6c",
+      "kind": "play",
+      "title": "Played together",
+      "detail": "The hatchling had a burst of energy.",
+      "created_at": "2026-04-11T23:47:38.067825Z"
+    },
+    {
+      "event_id": "event_134913f985cb",
+      "kind": "play",
+      "title": "Played together",
+      "detail": "The hatchling had a burst of energy.",
+      "created_at": "2026-04-11T23:47:41.987366Z"
+    },
+    {
+      "event_id": "event_c19a738fb102",
+      "kind": "play",
+      "title": "Played together",
+      "detail": "The hatchling had a burst of energy.",
+      "created_at": "2026-04-11T23:47:45.956432Z"
+    },
+    {
+      "event_id": "event_d20af3617e2a",
+      "kind": "sleep",
+      "title": "Rested for a while",
+      "detail": "The hatchling settled down and recovered energy.",
+      "created_at": "2026-04-11T23:48:59.243809Z"
+    },
+    {
+      "event_id": "event_da1377e9e5fb",
+      "kind": "feed",
+      "title": "Used milk bottle",
+      "detail": "Byteling responded to milk bottle.",
+      "created_at": "2026-04-11T23:49:03.827838Z"
+    },
+    {
+      "event_id": "event_2e76860fe429",
+      "kind": "growth",
+      "title": "Reached level 3",
+      "detail": "The hatchling became a infant.",
+      "created_at": "2026-04-11T23:49:03.827930Z"
+    },
+    {
+      "event_id": "event_ea959e932c2f",
+      "kind": "too_restful",
+      "title": "Already rested",
+      "detail": "The hatchling did not need sleep yet.",
+      "created_at": "2026-04-11T23:49:07.850212Z"
+    },
+    {
+      "event_id": "event_a739281384b1",
+      "kind": "pat",
+      "title": "Shared a comforting pat",
+      "detail": "The hatchling settled into the attention.",
+      "created_at": "2026-04-11T23:49:12.126191Z"
+    },
+    {
+      "event_id": "event_5bf3f1774760",
+      "kind": "play",
+      "title": "Played together",
+      "detail": "The hatchling had a burst of energy.",
+      "created_at": "2026-04-11T23:49:16.122685Z"
+    },
+    {
+      "event_id": "event_0bc3c77b18f3",
+      "kind": "pat",
+      "title": "Shared a comforting pat",
+      "detail": "The hatchling settled into the attention.",
+      "created_at": "2026-04-11T23:49:19.992011Z"
+    },
+    {
+      "event_id": "event_4aff48bcad0f",
+      "kind": "play",
+      "title": "Played together",
+      "detail": "The hatchling had a burst of energy.",
+      "created_at": "2026-04-11T23:49:24.338171Z"
+    },
+    {
+      "event_id": "event_485500a61e77",
+      "kind": "clean",
+      "title": "Had a bath",
+      "detail": "The hatchling is clean again.",
+      "created_at": "2026-04-11T23:49:29.025368Z"
+    },
+    {
+      "event_id": "event_0c46e4195ae2",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-11T23:49:35.792252Z"
+    },
+    {
+      "event_id": "event_9d8f41a0e392",
+      "kind": "feed",
+      "title": "Used milk bottle",
+      "detail": "Byteling responded to milk bottle.",
+      "created_at": "2026-04-11T23:49:41.445287Z"
+    },
+    {
+      "event_id": "event_867dddbcebef",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-11T23:50:37.402723Z"
+    },
+    {
+      "event_id": "event_3268de2d96cc",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-11T23:50:46.736120Z"
+    },
+    {
+      "event_id": "event_ac7f05470126",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-11T23:50:55.420455Z"
+    },
+    {
+      "event_id": "event_9ef51e175238",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-11T23:51:08.723966Z"
+    },
+    {
+      "event_id": "event_f716288dd416",
+      "kind": "feed",
+      "title": "Used milk bottle",
+      "detail": "Byteling responded to milk bottle.",
+      "created_at": "2026-04-11T23:51:13.091955Z"
+    },
+    {
+      "event_id": "event_0776db626b80",
+      "kind": "too_restful",
+      "title": "Already rested",
+      "detail": "The hatchling did not need sleep yet.",
+      "created_at": "2026-04-11T23:51:18.062802Z"
+    },
+    {
+      "event_id": "event_7fb21fb5275d",
+      "kind": "too_restful",
+      "title": "Already rested",
+      "detail": "The hatchling did not need sleep yet.",
+      "created_at": "2026-04-11T23:57:42.177676Z"
+    },
+    {
+      "event_id": "event_5f1bfa8c6e99",
+      "kind": "too_early_to_learn",
+      "title": "Learning was too hard right now",
+      "detail": "The hatchling is not ready for lessons yet.",
+      "created_at": "2026-04-11T23:57:56.401400Z"
+    },
+    {
+      "event_id": "event_dc451a89fc33",
+      "kind": "too_early_to_learn",
+      "title": "Learning was too hard right now",
+      "detail": "The hatchling is not ready for lessons yet.",
+      "created_at": "2026-04-11T23:58:01.523043Z"
+    },
+    {
+      "event_id": "event_528269e98722",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-11T23:58:05.450409Z"
+    },
+    {
+      "event_id": "event_20b9864f9933",
+      "kind": "play",
+      "title": "Played together",
+      "detail": "The hatchling had a burst of energy.",
+      "created_at": "2026-04-11T23:58:09.417313Z"
+    },
+    {
+      "event_id": "event_b47ba63157e4",
+      "kind": "sleep",
+      "title": "Rested for a while",
+      "detail": "The hatchling settled down and recovered energy.",
+      "created_at": "2026-04-11T23:58:13.535088Z"
+    },
+    {
+      "event_id": "event_15f6fcd04026",
+      "kind": "play",
+      "title": "Played together",
+      "detail": "The hatchling had a burst of energy.",
+      "created_at": "2026-04-11T23:58:18.456802Z"
+    },
+    {
+      "event_id": "event_b4af38a86aa3",
+      "kind": "growth",
+      "title": "Reached level 4",
+      "detail": "The hatchling became a infant.",
+      "created_at": "2026-04-11T23:58:18.456857Z"
+    },
+    {
+      "event_id": "event_e4737fec625d",
+      "kind": "too_early_to_learn",
+      "title": "Learning was too hard right now",
+      "detail": "The hatchling is not ready for lessons yet.",
+      "created_at": "2026-04-11T23:58:22.692237Z"
+    },
+    {
+      "event_id": "event_8527ad5dabbb",
+      "kind": "clean",
+      "title": "Had a bath",
+      "detail": "The hatchling is clean again.",
+      "created_at": "2026-04-11T23:58:27.234719Z"
+    },
+    {
+      "event_id": "event_1f600e1dbe71",
+      "kind": "too_early_to_learn",
+      "title": "Learning was too hard right now",
+      "detail": "The hatchling is not ready for lessons yet.",
+      "created_at": "2026-04-11T23:58:31.589945Z"
+    },
+    {
+      "event_id": "event_db3da59c3b6e",
+      "kind": "clean",
+      "title": "Had a bath",
+      "detail": "The hatchling is clean again.",
+      "created_at": "2026-04-11T23:58:35.995063Z"
+    },
+    {
+      "event_id": "event_abfe96f1c62a",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-11T23:58:40.626102Z"
+    },
+    {
+      "event_id": "event_80c0ff936ef3",
+      "kind": "play",
+      "title": "Played together",
+      "detail": "The hatchling had a burst of energy.",
+      "created_at": "2026-04-11T23:58:45.062237Z"
+    },
+    {
+      "event_id": "event_42414d1b9f29",
+      "kind": "sleep",
+      "title": "Rested for a while",
+      "detail": "The hatchling settled down and recovered energy.",
+      "created_at": "2026-04-11T23:58:50.059505Z"
+    },
+    {
+      "event_id": "event_20d71675e3c8",
+      "kind": "play",
+      "title": "Played together",
+      "detail": "The hatchling had a burst of energy.",
+      "created_at": "2026-04-11T23:58:53.793080Z"
+    },
+    {
+      "event_id": "event_0e9a6a8659e2",
+      "kind": "pat",
+      "title": "Shared a comforting pat",
+      "detail": "The hatchling settled into the attention.",
+      "created_at": "2026-04-11T23:58:57.932940Z"
+    },
+    {
+      "event_id": "event_ad576ef0e0a4",
+      "kind": "pat",
+      "title": "Shared a comforting pat",
+      "detail": "The hatchling settled into the attention.",
+      "created_at": "2026-04-11T23:59:02.743698Z"
+    },
+    {
+      "event_id": "event_c69119fbe06b",
+      "kind": "pat",
+      "title": "Shared a comforting pat",
+      "detail": "The hatchling settled into the attention.",
+      "created_at": "2026-04-11T23:59:06.997046Z"
+    },
+    {
+      "event_id": "event_0c142841b399",
+      "kind": "pat",
+      "title": "Shared a comforting pat",
+      "detail": "The hatchling settled into the attention.",
+      "created_at": "2026-04-11T23:59:10.824078Z"
+    },
+    {
+      "event_id": "event_f8090225558c",
+      "kind": "pat",
+      "title": "Shared a comforting pat",
+      "detail": "The hatchling settled into the attention.",
+      "created_at": "2026-04-11T23:59:14.946727Z"
+    },
+    {
+      "event_id": "event_94845c1dcd63",
+      "kind": "pat",
+      "title": "Shared a comforting pat",
+      "detail": "The hatchling settled into the attention.",
+      "created_at": "2026-04-11T23:59:19.483074Z"
+    },
+    {
+      "event_id": "event_25b1a4de5e18",
+      "kind": "pat",
+      "title": "Shared a comforting pat",
+      "detail": "The hatchling settled into the attention.",
+      "created_at": "2026-04-11T23:59:23.808980Z"
+    },
+    {
+      "event_id": "event_7af59833749e",
+      "kind": "pat",
+      "title": "Shared a comforting pat",
+      "detail": "The hatchling settled into the attention.",
+      "created_at": "2026-04-11T23:59:28.065088Z"
+    },
+    {
+      "event_id": "event_3611cba4a30d",
+      "kind": "pat",
+      "title": "Shared a comforting pat",
+      "detail": "The hatchling settled into the attention.",
+      "created_at": "2026-04-11T23:59:33.440929Z"
+    },
+    {
+      "event_id": "event_6a3db9afd974",
+      "kind": "sleep",
+      "title": "Rested for a while",
+      "detail": "The hatchling settled down and recovered energy.",
+      "created_at": "2026-04-11T23:59:39.808881Z"
+    },
+    {
+      "event_id": "event_62e6febcae7c",
+      "kind": "too_early_to_learn",
+      "title": "Learning was too hard right now",
+      "detail": "The hatchling is not ready for lessons yet.",
+      "created_at": "2026-04-11T23:59:45.147182Z"
+    },
+    {
+      "event_id": "event_31e59334667e",
+      "kind": "play",
+      "title": "Played together",
+      "detail": "The hatchling had a burst of energy.",
+      "created_at": "2026-04-11T23:59:50.386770Z"
+    },
+    {
+      "event_id": "event_f105e12fe27d",
+      "kind": "too_early_to_learn",
+      "title": "Learning was too hard right now",
+      "detail": "The hatchling is not ready for lessons yet.",
+      "created_at": "2026-04-11T23:59:54.622346Z"
+    },
+    {
+      "event_id": "event_eaa77e750a2c",
+      "kind": "play",
+      "title": "Played together",
+      "detail": "The hatchling had a burst of energy.",
+      "created_at": "2026-04-12T00:00:02.116524Z"
+    },
+    {
+      "event_id": "event_93b36096a897",
+      "kind": "too_early_to_learn",
+      "title": "Learning was too hard right now",
+      "detail": "The hatchling is not ready for lessons yet.",
+      "created_at": "2026-04-12T00:00:09.786702Z"
+    },
+    {
+      "event_id": "event_f38faa622f16",
+      "kind": "feed",
+      "title": "Used milk bottle",
+      "detail": "Byteling responded to milk bottle.",
+      "created_at": "2026-04-12T00:00:14.435780Z"
+    },
+    {
+      "event_id": "event_5005cfde2b5c",
+      "kind": "growth",
+      "title": "Reached level 5",
+      "detail": "The hatchling became a infant.",
+      "created_at": "2026-04-12T00:00:14.435847Z"
+    },
+    {
+      "event_id": "event_736df278a99a",
+      "kind": "too_early_to_learn",
+      "title": "Learning was too hard right now",
+      "detail": "The hatchling is not ready for lessons yet.",
+      "created_at": "2026-04-12T00:00:18.587803Z"
+    },
+    {
+      "event_id": "event_896e5fb43386",
+      "kind": "too_early_to_learn",
+      "title": "Learning was too hard right now",
+      "detail": "The hatchling is not ready for lessons yet.",
+      "created_at": "2026-04-12T00:00:24.638282Z"
+    },
+    {
+      "event_id": "event_d759c229c4e4",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-12T00:00:35.436970Z"
+    },
+    {
+      "event_id": "event_fd26e5640d74",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-12T00:00:49.303597Z"
+    },
+    {
+      "event_id": "event_9bbf83546002",
+      "kind": "too_early_to_learn",
+      "title": "Learning was too hard right now",
+      "detail": "The hatchling is not ready for lessons yet.",
+      "created_at": "2026-04-12T00:00:53.671534Z"
+    },
+    {
+      "event_id": "event_accc720f3366",
+      "kind": "feed",
+      "title": "Used milk bottle",
+      "detail": "Byteling responded to milk bottle.",
+      "created_at": "2026-04-12T00:00:59.350465Z"
+    },
+    {
+      "event_id": "event_6ba741eaae83",
+      "kind": "too_early_to_learn",
+      "title": "Learning was too hard right now",
+      "detail": "The hatchling is not ready for lessons yet.",
+      "created_at": "2026-04-12T00:01:06.223403Z"
+    },
+    {
+      "event_id": "event_a83ff263cff8",
+      "kind": "feed",
+      "title": "Used milk bottle",
+      "detail": "Byteling responded to milk bottle.",
+      "created_at": "2026-04-12T00:01:12.868259Z"
+    },
+    {
+      "event_id": "event_79a51645e445",
+      "kind": "too_early_to_learn",
+      "title": "Learning was too hard right now",
+      "detail": "The hatchling is not ready for lessons yet.",
+      "created_at": "2026-04-12T00:01:17.234024Z"
+    },
+    {
+      "event_id": "event_b05807a23109",
+      "kind": "feed",
+      "title": "Used milk bottle",
+      "detail": "Byteling responded to milk bottle.",
+      "created_at": "2026-04-12T00:01:22.616113Z"
+    },
+    {
+      "event_id": "event_f4c750e9f745",
+      "kind": "too_early_to_learn",
+      "title": "Learning was too hard right now",
+      "detail": "The hatchling is not ready for lessons yet.",
+      "created_at": "2026-04-12T00:01:27.027188Z"
+    },
+    {
+      "event_id": "event_35d6863314cc",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-12T00:01:33.510523Z"
+    },
+    {
+      "event_id": "event_8be0bfe485db",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-12T00:01:39.786715Z"
+    },
+    {
+      "event_id": "event_87f6735b20d6",
+      "kind": "too_early_to_learn",
+      "title": "Learning was too hard right now",
+      "detail": "The hatchling is not ready for lessons yet.",
+      "created_at": "2026-04-12T00:01:47.096823Z"
+    },
+    {
+      "event_id": "event_63f7d91419f0",
+      "kind": "too_restful",
+      "title": "Already rested",
+      "detail": "The hatchling did not need sleep yet.",
+      "created_at": "2026-04-12T00:01:51.323917Z"
+    },
+    {
+      "event_id": "event_272fc2323e26",
+      "kind": "play",
+      "title": "Played together",
+      "detail": "The hatchling had a burst of energy.",
+      "created_at": "2026-04-12T00:01:55.463195Z"
+    },
+    {
+      "event_id": "event_464b1bac8eae",
+      "kind": "pat",
+      "title": "Shared a comforting pat",
+      "detail": "The hatchling settled into the attention.",
+      "created_at": "2026-04-12T00:01:59.790890Z"
+    },
+    {
+      "event_id": "event_8c5047cdf2f6",
+      "kind": "play",
+      "title": "Played together",
+      "detail": "The hatchling had a burst of energy.",
+      "created_at": "2026-04-12T00:02:03.882433Z"
+    },
+    {
+      "event_id": "event_508403e3d55c",
+      "kind": "too_early_to_learn",
+      "title": "Learning was too hard right now",
+      "detail": "The hatchling is not ready for lessons yet.",
+      "created_at": "2026-04-12T00:02:08.039346Z"
+    },
+    {
+      "event_id": "event_12ef2ee0548e",
+      "kind": "too_early_to_learn",
+      "title": "Learning was too hard right now",
+      "detail": "The hatchling is not ready for lessons yet.",
+      "created_at": "2026-04-12T00:02:31.535273Z"
+    },
+    {
+      "event_id": "event_8f3616fd93a2",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-12T00:02:43.999109Z"
+    },
+    {
+      "event_id": "event_7b19fdd2c38d",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-12T00:02:57.324579Z"
+    },
+    {
+      "event_id": "event_ba288d4f43c0",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-12T00:03:05.917236Z"
+    },
+    {
+      "event_id": "event_6241b55a8ad0",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-12T00:03:20.665569Z"
+    },
+    {
+      "event_id": "event_6186ad418528",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-12T00:03:45.516535Z"
+    },
+    {
+      "event_id": "event_667a2faa8bca",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-12T00:03:54.982928Z"
+    },
+    {
+      "event_id": "event_9c060542f96e",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-12T00:04:07.830736Z"
+    },
+    {
+      "event_id": "event_d2043312829c",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-12T00:04:13.493549Z"
+    },
+    {
+      "event_id": "event_cd80a32cd5f6",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-12T00:04:18.308973Z"
+    },
+    {
+      "event_id": "event_742b91a3aa35",
+      "kind": "too_early_to_learn",
+      "title": "Learning was too hard right now",
+      "detail": "The hatchling is not ready for lessons yet.",
+      "created_at": "2026-04-12T00:04:25.780660Z"
+    },
+    {
+      "event_id": "event_eb3550bc1f08",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-12T00:05:29.481710Z"
+    },
+    {
+      "event_id": "event_7a17d3f0b580",
+      "kind": "invalid_stage_item",
+      "title": "shell_warmth is not allowed yet",
+      "detail": "Infant stage cannot use shell_warmth yet.",
+      "created_at": "2026-04-12T00:05:29.492089Z"
+    },
+    {
+      "event_id": "event_0e577ec4e532",
+      "kind": "learn_profile",
+      "title": "Learned about the player",
+      "detail": "I am Stefan. I am your caregiver.",
+      "created_at": "2026-04-12T00:07:36.846002Z"
+    },
+    {
+      "event_id": "event_d11c7fa4c260",
+      "kind": "learn_profile",
+      "title": "Learned about the player",
+      "detail": "I am CEO of Qbit.",
+      "created_at": "2026-04-12T00:07:53.858542Z"
+    },
+    {
+      "event_id": "event_ac3bd3523a86",
+      "kind": "learn_profile",
+      "title": "Learned about the player",
+      "detail": "I am building qbit.",
+      "created_at": "2026-04-12T00:08:01.682273Z"
+    },
+    {
+      "event_id": "event_1358168181c8",
+      "kind": "clean",
+      "title": "Had a bath",
+      "detail": "The hatchling is clean again.",
+      "created_at": "2026-04-12T00:08:12.763837Z"
+    },
+    {
+      "event_id": "event_fbe247e84607",
+      "kind": "learn_profile",
+      "title": "Learned about the player",
+      "detail": "I am Stefan. I am your caregiver.",
+      "created_at": "2026-04-12T00:08:50.033406Z"
+    },
+    {
+      "event_id": "event_f76f2649027e",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-12T00:09:00.993641Z"
+    },
+    {
+      "event_id": "event_340e8a1c8872",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-12T00:09:10.292732Z"
+    },
+    {
+      "event_id": "event_7deb1e7d20b7",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-12T00:09:22.193986Z"
+    },
+    {
+      "event_id": "event_e7987b2d128e",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-12T00:09:30.214348Z"
+    },
+    {
+      "event_id": "event_65861c960ea1",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-12T00:09:41.609434Z"
+    },
+    {
+      "event_id": "event_da89d57fd559",
+      "kind": "growth",
+      "title": "Reached level 6",
+      "detail": "The hatchling became a toddler.",
+      "created_at": "2026-04-12T00:09:41.609509Z"
+    },
+    {
+      "event_id": "event_aebef6987837",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-12T00:09:58.753984Z"
+    },
+    {
+      "event_id": "event_27af25642157",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-12T00:10:15.506559Z"
+    },
+    {
+      "event_id": "event_7cf901be1779",
+      "kind": "feed",
+      "title": "Used soft food bowl",
+      "detail": "Glimmer responded to soft food bowl.",
+      "created_at": "2026-04-12T00:10:38.740198Z"
+    },
+    {
+      "event_id": "event_9c6453a88c76",
+      "kind": "learn_profile",
+      "title": "Learned about the player",
+      "detail": "I am building qbit.",
+      "created_at": "2026-04-12T00:10:49.769364Z"
+    },
+    {
+      "event_id": "event_a44bbc873e88",
+      "kind": "sleep",
+      "title": "Rested for a while",
+      "detail": "The hatchling settled down and recovered energy.",
+      "created_at": "2026-04-12T00:11:35.547469Z"
+    },
+    {
+      "event_id": "event_2491c2c6a767",
+      "kind": "learn_profile",
+      "title": "Learned about the player",
+      "detail": "I am building qbit.",
+      "created_at": "2026-04-12T00:11:49.296112Z"
+    },
+    {
+      "event_id": "event_3fc53ad61e26",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-12T00:12:06.120177Z"
+    },
+    {
+      "event_id": "event_ab3076e7ec99",
+      "kind": "play",
+      "title": "Played together",
+      "detail": "The hatchling had a burst of energy.",
+      "created_at": "2026-04-12T00:13:22.903034Z"
+    },
+    {
+      "event_id": "event_fa9f39076aa2",
+      "kind": "annoyed",
+      "title": "Got annoyed",
+      "detail": "The hatchling felt teased and spent extra energy pushing back.",
+      "created_at": "2026-04-12T00:13:28.873879Z"
+    },
+    {
+      "event_id": "event_7ab4df131f93",
+      "kind": "annoyed",
+      "title": "Got annoyed",
+      "detail": "The hatchling felt teased and spent extra energy pushing back.",
+      "created_at": "2026-04-12T00:13:39.107571Z"
+    },
+    {
+      "event_id": "event_a9bcc89e6b2c",
+      "kind": "annoyed",
+      "title": "Got annoyed",
+      "detail": "The hatchling felt teased and spent extra energy pushing back.",
+      "created_at": "2026-04-12T00:13:56.925626Z"
+    },
+    {
+      "event_id": "event_056e6370e31b",
+      "kind": "play",
+      "title": "Played together",
+      "detail": "The hatchling had a burst of energy.",
+      "created_at": "2026-04-12T00:14:06.746335Z"
+    },
+    {
+      "event_id": "event_abeeab316969",
+      "kind": "feed",
+      "title": "Used soft food bowl",
+      "detail": "Glimmer responded to soft food bowl.",
+      "created_at": "2026-04-12T00:14:44.301237Z"
+    },
+    {
+      "event_id": "event_f01a238de82b",
+      "kind": "learn_profile",
+      "title": "Learned about the player",
+      "detail": "I am building qbit.",
+      "created_at": "2026-04-12T00:14:57.620314Z"
+    },
+    {
+      "event_id": "event_8913c89917d9",
+      "kind": "annoyed",
+      "title": "Got annoyed",
+      "detail": "The hatchling felt teased and spent extra energy pushing back.",
+      "created_at": "2026-04-12T00:17:18.899603Z"
+    },
+    {
+      "event_id": "event_580b542aa5ae",
+      "kind": "annoyed",
+      "title": "Got annoyed",
+      "detail": "The hatchling felt teased and spent extra energy pushing back.",
+      "created_at": "2026-04-12T00:17:23.331530Z"
+    },
+    {
+      "event_id": "event_e681218ece36",
+      "kind": "annoyed",
+      "title": "Got annoyed",
+      "detail": "The hatchling felt teased and spent extra energy pushing back.",
+      "created_at": "2026-04-12T00:17:30.261635Z"
+    },
+    {
+      "event_id": "event_7d5fea6fa773",
+      "kind": "sleep",
+      "title": "Rested for a while",
+      "detail": "The hatchling settled down and recovered energy.",
+      "created_at": "2026-04-12T00:17:46.105039Z"
+    },
+    {
+      "event_id": "event_e34a0415b4d3",
+      "kind": "learn_profile",
+      "title": "Learned about the player",
+      "detail": "I am Stefan. I am your caregiver.",
+      "created_at": "2026-04-12T00:18:03.187513Z"
+    },
+    {
+      "event_id": "event_b974992e9b49",
+      "kind": "learn_profile",
+      "title": "Learned about the player",
+      "detail": "I am CEO of Qbit.",
+      "created_at": "2026-04-12T00:18:07.819205Z"
+    },
+    {
+      "event_id": "event_841d6bceda1c",
+      "kind": "learn_profile",
+      "title": "Learned about the player",
+      "detail": "I am building qbit.",
+      "created_at": "2026-04-12T00:18:13.215612Z"
+    },
+    {
+      "event_id": "event_4c5971c391ab",
+      "kind": "feed",
+      "title": "Used soft food bowl",
+      "detail": "Glimmer responded to soft food bowl.",
+      "created_at": "2026-04-12T00:18:25.807310Z"
+    },
+    {
+      "event_id": "event_b4605a8790a1",
+      "kind": "feed",
+      "title": "Used soft food bowl",
+      "detail": "Glimmer responded to soft food bowl.",
+      "created_at": "2026-04-12T00:18:32.488941Z"
+    },
+    {
+      "event_id": "event_d995f6d7f9cd",
+      "kind": "learn_profile",
+      "title": "Learned about the player",
+      "detail": "I am building qbit.",
+      "created_at": "2026-04-12T00:18:50.235303Z"
+    },
+    {
+      "event_id": "event_94a95f59e8a3",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-12T00:19:01.161179Z"
+    },
+    {
+      "event_id": "event_f472abd08d0c",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-12T00:19:08.231394Z"
+    },
+    {
+      "event_id": "event_eb0b903c5964",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-12T00:19:29.300371Z"
+    },
+    {
+      "event_id": "event_de767e9f2dac",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-12T00:19:43.447463Z"
+    },
+    {
+      "event_id": "event_cf3ce03cf1cb",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-12T00:19:55.930192Z"
+    },
+    {
+      "event_id": "event_22be7335507d",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-12T00:20:04.594411Z"
+    },
+    {
+      "event_id": "event_b09b647fa198",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-12T00:20:20.373876Z"
+    },
+    {
+      "event_id": "event_6099812b44d7",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-12T00:20:31.361322Z"
+    },
+    {
+      "event_id": "event_6fd3b56f9e3d",
+      "kind": "learn_profile",
+      "title": "Learned about the player",
+      "detail": "I am CEO of Qbit.",
+      "created_at": "2026-04-12T00:20:52.736925Z"
+    },
+    {
+      "event_id": "event_01fd7a4a52e0",
+      "kind": "learn_profile",
+      "title": "Learned about the player",
+      "detail": "I am Stefan. I am your caregiver.",
+      "created_at": "2026-04-12T00:20:57.237914Z"
+    },
+    {
+      "event_id": "event_3f2de283b6f7",
+      "kind": "growth",
+      "title": "Reached level 7",
+      "detail": "The hatchling became a toddler.",
+      "created_at": "2026-04-12T00:20:57.238012Z"
+    },
+    {
+      "event_id": "event_adfacf3306e9",
+      "kind": "learn_profile",
+      "title": "Learned about the player",
+      "detail": "I am building qbit.",
+      "created_at": "2026-04-12T00:21:02.593696Z"
+    },
+    {
+      "event_id": "event_041d2d73323c",
+      "kind": "sleep",
+      "title": "Rested for a while",
+      "detail": "The hatchling settled down and recovered energy.",
+      "created_at": "2026-04-12T00:21:13.937795Z"
+    },
+    {
+      "event_id": "event_f485bdb2bc2e",
+      "kind": "sleep",
+      "title": "Rested for a while",
+      "detail": "The hatchling settled down and recovered energy.",
+      "created_at": "2026-04-12T00:21:23.268506Z"
+    },
+    {
+      "event_id": "event_577acf0a95cf",
+      "kind": "clean",
+      "title": "Had a bath",
+      "detail": "The hatchling is clean again.",
+      "created_at": "2026-04-12T00:21:54.838875Z"
+    },
+    {
+      "event_id": "event_ff11adccdf3d",
+      "kind": "annoyed",
+      "title": "Got annoyed",
+      "detail": "The hatchling felt teased and spent extra energy pushing back.",
+      "created_at": "2026-04-12T00:22:06.719490Z"
+    },
+    {
+      "event_id": "event_491375913bc8",
+      "kind": "annoyed",
+      "title": "Got annoyed",
+      "detail": "The hatchling felt teased and spent extra energy pushing back.",
+      "created_at": "2026-04-12T00:22:15.613925Z"
+    },
+    {
+      "event_id": "event_92e3e37f707a",
+      "kind": "annoyed",
+      "title": "Got annoyed",
+      "detail": "The hatchling felt teased and spent extra energy pushing back.",
+      "created_at": "2026-04-12T00:22:19.620319Z"
+    },
+    {
+      "event_id": "event_ce7c5fdb4e05",
+      "kind": "annoyed",
+      "title": "Got annoyed",
+      "detail": "The hatchling felt teased and spent extra energy pushing back.",
+      "created_at": "2026-04-12T00:22:24.173530Z"
+    },
+    {
+      "event_id": "event_d7757617f140",
+      "kind": "annoyed",
+      "title": "Got annoyed",
+      "detail": "The hatchling felt teased and spent extra energy pushing back.",
+      "created_at": "2026-04-12T00:22:29.313436Z"
+    },
+    {
+      "event_id": "event_a4f7c881c02d",
+      "kind": "annoyed",
+      "title": "Got annoyed",
+      "detail": "The hatchling felt teased and spent extra energy pushing back.",
+      "created_at": "2026-04-12T00:22:34.277579Z"
+    },
+    {
+      "event_id": "event_a75bd6204662",
+      "kind": "annoyed",
+      "title": "Got annoyed",
+      "detail": "The hatchling felt teased and spent extra energy pushing back.",
+      "created_at": "2026-04-12T00:22:43.004719Z"
+    },
+    {
+      "event_id": "event_97bedcb5c951",
+      "kind": "annoyed",
+      "title": "Got annoyed",
+      "detail": "The hatchling felt teased and spent extra energy pushing back.",
+      "created_at": "2026-04-12T00:22:53.640187Z"
+    },
+    {
+      "event_id": "event_c570436c54e0",
+      "kind": "sleep",
+      "title": "Rested for a while",
+      "detail": "The hatchling settled down and recovered energy.",
+      "created_at": "2026-04-12T00:23:11.949128Z"
+    },
+    {
+      "event_id": "event_9ac2207d50f6",
+      "kind": "play",
+      "title": "Played together",
+      "detail": "The hatchling had a burst of energy.",
+      "created_at": "2026-04-12T00:23:23.686354Z"
+    },
+    {
+      "event_id": "event_b6fd5b16440f",
+      "kind": "play",
+      "title": "Played together",
+      "detail": "The hatchling had a burst of energy.",
+      "created_at": "2026-04-12T00:23:28.064568Z"
+    },
+    {
+      "event_id": "event_a5b82fb5d06c",
+      "kind": "feed",
+      "title": "Used soft food bowl",
+      "detail": "Glimmer responded to soft food bowl.",
+      "created_at": "2026-04-12T00:23:39.111097Z"
+    },
+    {
+      "event_id": "event_0ed964d63a57",
+      "kind": "feed",
+      "title": "Used soft food bowl",
+      "detail": "Glimmer responded to soft food bowl.",
+      "created_at": "2026-04-12T00:23:46.021345Z"
+    },
+    {
+      "event_id": "event_9300dc3c17d9",
+      "kind": "feed",
+      "title": "Used soft food bowl",
+      "detail": "Glimmer responded to soft food bowl.",
+      "created_at": "2026-04-12T00:23:53.621035Z"
+    },
+    {
+      "event_id": "event_599f952513c7",
+      "kind": "sleep",
+      "title": "Rested for a while",
+      "detail": "The hatchling settled down and recovered energy.",
+      "created_at": "2026-04-12T00:24:00.139911Z"
+    },
+    {
+      "event_id": "event_b5fee3d7c783",
+      "kind": "sleep",
+      "title": "Rested for a while",
+      "detail": "The hatchling settled down and recovered energy.",
+      "created_at": "2026-04-12T00:24:06.284103Z"
+    },
+    {
+      "event_id": "event_053a9579fee6",
+      "kind": "sleep",
+      "title": "Rested for a while",
+      "detail": "The hatchling settled down and recovered energy.",
+      "created_at": "2026-04-12T00:24:11.449347Z"
+    },
+    {
+      "event_id": "event_a066f3d2b1a8",
+      "kind": "sleep",
+      "title": "Rested for a while",
+      "detail": "The hatchling settled down and recovered energy.",
+      "created_at": "2026-04-12T00:24:15.692992Z"
+    },
+    {
+      "event_id": "event_959fa60cc56b",
+      "kind": "too_restful",
+      "title": "Already rested",
+      "detail": "The hatchling did not need sleep yet.",
+      "created_at": "2026-04-12T00:24:20.515157Z"
+    },
+    {
+      "event_id": "event_808e78d8e54d",
+      "kind": "feed",
+      "title": "Used soft food bowl",
+      "detail": "Glimmer responded to soft food bowl.",
+      "created_at": "2026-04-12T00:24:29.365284Z"
+    },
+    {
+      "event_id": "event_342c3fc5d630",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-12T00:24:40.183433Z"
+    },
+    {
+      "event_id": "event_6244c693de23",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-12T00:24:58.237681Z"
+    },
+    {
+      "event_id": "event_505588a3494a",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-12T00:26:05.041757Z"
+    },
+    {
+      "event_id": "event_25c9fd4af7e2",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-12T00:26:32.064966Z"
+    },
+    {
+      "event_id": "event_44f4bc20c788",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-12T00:26:53.311577Z"
+    },
+    {
+      "event_id": "event_52bc8bc9cbb7",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-12T00:27:08.355131Z"
+    },
+    {
+      "event_id": "event_4d54754c2cc2",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-12T00:27:19.326295Z"
+    },
+    {
+      "event_id": "event_973d205a03e5",
+      "kind": "pat",
+      "title": "Shared a comforting pat",
+      "detail": "The hatchling settled into the attention.",
+      "created_at": "2026-04-12T00:27:28.305290Z"
+    },
+    {
+      "event_id": "event_406481a7102d",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-12T00:27:35.409772Z"
+    },
+    {
+      "event_id": "event_b35d0f41a0f4",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-12T00:27:47.390114Z"
+    },
+    {
+      "event_id": "event_5baa3c05041b",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-12T00:27:58.442810Z"
+    },
+    {
+      "event_id": "event_bdc238e7cab5",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-12T00:28:11.254669Z"
+    },
+    {
+      "event_id": "event_03e77b0d63f8",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-12T00:28:22.977008Z"
+    },
+    {
+      "event_id": "event_b71cd73aa5fc",
+      "kind": "clean",
+      "title": "Had a bath",
+      "detail": "The hatchling is clean again.",
+      "created_at": "2026-04-12T00:29:27.333473Z"
+    },
+    {
+      "event_id": "event_5a9042710bc7",
+      "kind": "learn_profile",
+      "title": "Learned about the player",
+      "detail": "I am Stefan. I am your caregiver.",
+      "created_at": "2026-04-12T00:29:33.996414Z"
+    },
+    {
+      "event_id": "event_6269723e0892",
+      "kind": "talk",
+      "title": "Listened to the player",
+      "detail": "The hatchling paid attention to the conversation.",
+      "created_at": "2026-04-12T00:32:21.588814Z"
+    },
+    {
+      "event_id": "event_dc90b203324a",
+      "kind": "learn_profile",
+      "title": "Learned about the player",
+      "detail": "I am Stefan. I am your caregiver.",
+      "created_at": "2026-04-12T00:32:31.489916Z"
+    },
+    {
+      "event_id": "event_c5eff51e71ad",
+      "kind": "learn_profile",
+      "title": "Learned about the player",
+      "detail": "I am building qbit.",
+      "created_at": "2026-04-12T00:32:36.911470Z"
+    },
+    {
+      "event_id": "event_48f839805d34",
+      "kind": "growth",
+      "title": "Reached level 8",
+      "detail": "The hatchling became a toddler.",
+      "created_at": "2026-04-12T00:32:36.911556Z"
+    }
+  ],
+  "updated_at": "2026-04-12T00:39:29.311986Z"
+}

@@ -1,0 +1,57 @@
+- main [ref=e3]:
+  - complementary [ref=e4]:
+    - generic [ref=e5]:
+      - button "Model −" [ref=e6] [cursor=pointer]:
+        - generic [ref=e7]: Model
+        - generic [ref=e8]: −
+      - generic [ref=e10]:
+        - button "Qwen 3" [ref=e11] [cursor=pointer]
+        - button "Llama 3.1" [ref=e12] [cursor=pointer]
+        - button "Mistral" [ref=e13] [cursor=pointer]
+        - button "Gemma 3" [ref=e14] [cursor=pointer]
+    - generic [ref=e15]:
+      - button "Companion Profile −" [ref=e16] [cursor=pointer]:
+        - generic [ref=e17]: Companion Profile
+        - generic [ref=e18]: −
+      - generic [ref=e20]:
+        - generic [ref=e21]: "Name: Companion"
+        - generic [ref=e22]: "Level: 1"
+        - generic [ref=e23]: "Stage: 1"
+        - generic [ref=e24]: "Emotion: calm"
+        - generic [ref=e25]: "XP: 0"
+    - generic [ref=e26]:
+      - button "Actions −" [ref=e27] [cursor=pointer]:
+        - generic [ref=e28]: Actions
+        - generic [ref=e29]: −
+      - generic [ref=e31]:
+        - button "Feed" [ref=e32] [cursor=pointer]
+        - button "Pet" [ref=e33] [cursor=pointer]
+        - button "Sleep" [ref=e34] [cursor=pointer]
+        - button "Inspect" [ref=e35] [cursor=pointer]
+    - generic [ref=e36]:
+      - button "Items −" [ref=e37] [cursor=pointer]:
+        - generic [ref=e38]: Items
+        - generic [ref=e39]: −
+      - generic [ref=e41]:
+        - generic [ref=e42]: apple
+        - generic [ref=e43]: milk
+    - generic [ref=e44]:
+      - button "Tools −" [ref=e45] [cursor=pointer]:
+        - generic [ref=e46]: Tools
+        - generic [ref=e47]: −
+      - generic [ref=e49]:
+        - generic [ref=e50]:
+          - strong [ref=e51]: Inspect World
+          - text: (enabled)
+        - generic [ref=e52]:
+          - strong [ref=e53]: Summarize Memory
+          - text: (enabled)
+        - generic [ref=e54]:
+          - strong [ref=e55]: Read Markdown Memory
+          - text: (disabled)
+    - button "Memory +" [ref=e57] [cursor=pointer]:
+      - generic [ref=e58]: Memory
+      - generic [ref=e59]: +
+    - button "Developer +" [ref=e61] [cursor=pointer]:
+      - generic [ref=e62]: Developer
+      - generic [ref=e63]: +

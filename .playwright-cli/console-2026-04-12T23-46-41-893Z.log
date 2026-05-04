@@ -1,0 +1,147 @@
+[      20ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:21548
+[ 4791575ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:21548
+[ 4892373ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5173/src/App.tsx?t=1776042494089:0
+[ 4892375ms] [ERROR] [hmr] Failed to reload /src/App.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:5173/@vite/client:175
+[ 4910150ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5173/src/App.tsx?t=1776042511872:0
+[ 4910151ms] [ERROR] [hmr] Failed to reload /src/App.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:5173/@vite/client:175
+[ 5877777ms] ReferenceError: maxX is not defined
+    at PixelPetStage (http://127.0.0.1:5173/src/components/PixelPetStage.tsx?t=1776043479569:358:81)
+    at renderWithHooks (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:11546:26)
+    at updateFunctionComponent (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:14580:28)
+    at beginWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:15922:22)
+    at HTMLUnknownElement.callCallback2 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:3672:22)
+    at Object.invokeGuardedCallbackDev (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:3697:24)
+    at invokeGuardedCallback (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:3731:39)
+    at beginWork$1 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:19763:15)
+    at performUnitOfWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:19196:20)
+    at workLoopSync (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:19135:13)
+[ 5877778ms] ReferenceError: maxX is not defined
+    at PixelPetStage (http://127.0.0.1:5173/src/components/PixelPetStage.tsx?t=1776043479569:358:81)
+    at renderWithHooks (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:11546:26)
+    at updateFunctionComponent (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:14580:28)
+    at beginWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:15922:22)
+    at HTMLUnknownElement.callCallback2 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:3672:22)
+    at Object.invokeGuardedCallbackDev (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:3697:24)
+    at invokeGuardedCallback (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:3731:39)
+    at beginWork$1 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:19763:15)
+    at performUnitOfWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:19196:20)
+    at workLoopSync (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:19135:13)
+[ 5877779ms] [ERROR] The above error occurred in the <PixelPetStage> component:
+
+    at PixelPetStage (http://127.0.0.1:5173/src/components/PixelPetStage.tsx?t=1776043479569:133:3)
+    at div
+    at section
+    at main
+    at div
+    at App (http://127.0.0.1:5173/src/App.tsx?t=1776043472366:531:33)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:14029
+[ 5877779ms] ReferenceError: maxX is not defined
+    at PixelPetStage (http://127.0.0.1:5173/src/components/PixelPetStage.tsx?t=1776043479569:358:81)
+    at renderWithHooks (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:11546:26)
+    at updateFunctionComponent (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:14580:28)
+    at beginWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:15922:22)
+    at beginWork$1 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:19751:22)
+    at performUnitOfWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:19196:20)
+    at workLoopSync (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:19135:13)
+    at renderRootSync (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:19114:15)
+    at recoverFromConcurrentError (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:18734:28)
+    at performSyncWorkOnRoot (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:18877:28)
+[ 5896184ms] ReferenceError: maxX is not defined
+    at PixelPetStage (http://127.0.0.1:5173/src/components/PixelPetStage.tsx?t=1776043479569:358:81)
+    at renderWithHooks (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:11546:26)
+    at mountIndeterminateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:14924:21)
+    at beginWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:15912:22)
+    at HTMLUnknownElement.callCallback2 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:3672:22)
+    at Object.invokeGuardedCallbackDev (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:3697:24)
+    at invokeGuardedCallback (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:3731:39)
+    at beginWork$1 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:19763:15)
+    at performUnitOfWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:19196:20)
+    at workLoopSync (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:19135:13)
+[ 5896190ms] ReferenceError: maxX is not defined
+    at PixelPetStage (http://127.0.0.1:5173/src/components/PixelPetStage.tsx?t=1776043479569:358:81)
+    at renderWithHooks (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:11546:26)
+    at mountIndeterminateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:14924:21)
+    at beginWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:15912:22)
+    at HTMLUnknownElement.callCallback2 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:3672:22)
+    at Object.invokeGuardedCallbackDev (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:3697:24)
+    at invokeGuardedCallback (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:3731:39)
+    at beginWork$1 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:19763:15)
+    at performUnitOfWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:19196:20)
+    at workLoopSync (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:19135:13)
+[ 5896191ms] [ERROR] The above error occurred in the <PixelPetStage> component:
+
+    at PixelPetStage (http://127.0.0.1:5173/src/components/PixelPetStage.tsx?t=1776043479569:133:3)
+    at div
+    at section
+    at main
+    at div
+    at App (http://127.0.0.1:5173/src/App.tsx?t=1776043497602:531:33)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:14029
+[ 5896191ms] ReferenceError: maxX is not defined
+    at PixelPetStage (http://127.0.0.1:5173/src/components/PixelPetStage.tsx?t=1776043479569:358:81)
+    at renderWithHooks (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:11546:26)
+    at mountIndeterminateComponent (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:14924:21)
+    at beginWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:15912:22)
+    at beginWork$1 (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:19751:22)
+    at performUnitOfWork (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:19196:20)
+    at workLoopSync (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:19135:13)
+    at renderRootSync (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:19114:15)
+    at recoverFromConcurrentError (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:18734:28)
+    at performConcurrentWorkOnRoot (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:18682:30)
+[ 6183270ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5173/src/components/PixelPetStage.tsx?t=1776043785093:0
+[ 6183270ms] [ERROR] [hmr] Failed to reload /src/components/PixelPetStage.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:5173/@vite/client:175
+[ 7222035ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5173/src/components/PixelPetStage.tsx?t=1776044823872:0
+[ 7222035ms] [ERROR] [hmr] Failed to reload /src/components/PixelPetStage.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:5173/@vite/client:175
+[ 8322709ms] [ERROR] ReferenceError: BookOpen is not defined
+    at http://127.0.0.1:5173/src/App.tsx?t=1776045924473:63:96 @ http://127.0.0.1:5173/@vite/client:173
+[ 8322709ms] [ERROR] [hmr] Failed to reload /src/App.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:5173/@vite/client:175
+[ 8341231ms] [ERROR] ReferenceError: BookOpen is not defined
+    at http://127.0.0.1:5173/src/App.tsx?t=1776045942951:63:96 @ http://127.0.0.1:5173/@vite/client:173
+[ 8341231ms] [ERROR] [hmr] Failed to reload /src/App.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:5173/@vite/client:175
+[ 8351261ms] [ERROR] ReferenceError: BookOpen is not defined
+    at http://127.0.0.1:5173/src/App.tsx?t=1776045952981:63:96 @ http://127.0.0.1:5173/@vite/client:173
+[ 8351262ms] [ERROR] [hmr] Failed to reload /src/App.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:5173/@vite/client:175
+[ 8891542ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5173/src/App.tsx?t=1776046493373:0
+[ 8891543ms] [ERROR] [hmr] Failed to reload /src/App.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:5173/@vite/client:175
+[ 9757100ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5173/src/App.tsx?t=1776046521609:0
+[10833467ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5173/src/App.tsx?t=1776046521609:0
+[10839553ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5173/src/App.tsx?t=1776048441370:0
+[10844718ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5173/src/App.tsx?t=1776048446546:0
+[12154548ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:21548
+[12154574ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/api/pet/wake:0
+[12154578ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/api/pet/wake:0
+[12169468ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/api/pet/wake:0
+[12172815ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:21548
+[12172828ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/api/pet/wake:0
+[12172838ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/api/pet/wake:0
+[12333977ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:21548
+[12333993ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/api/pet/wake:0
+[12333998ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/api/pet/wake:0
+[12376440ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:21548
+[12376454ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/api/pet/wake:0
+[12376456ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/api/pet/wake:0
+[12613496ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/api/pet/wake:0
+[12619001ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:21548
+[12619020ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/api/pet/wake:0
+[12619024ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/api/pet/wake:0
+[12619270ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:21548
+[12619300ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/api/pet/wake:0
+[12619303ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/api/pet/wake:0
+[12669822ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/api/pet/wake:0
+[12679784ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:21548
+[12679812ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/api/pet/wake:0
+[12679822ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/api/pet/wake:0
+[12724735ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/api/pet/wake:0
+[12729758ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=35f31cb4:21548
+[12729787ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/api/pet/wake:0
+[12729791ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/api/pet/wake:0
+[41635157ms] [LOG] [vite] server connection lost. Polling for restart... @ http://127.0.0.1:5173/@vite/client:559
+[41637211ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/:0
+[41640256ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/:0
+[41643316ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/:0
+[41646371ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5173/:0
+[41648093ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:21548

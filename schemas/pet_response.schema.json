@@ -1,0 +1,32 @@
+﻿{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PetResponse",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "speech": { "type": "string", "maxLength": 160 },
+    "emotion": {
+      "type": "string",
+      "enum": ["neutral", "happy", "content", "excited", "sleepy", "sad", "curious", "proud", "shy", "sick", "upset"]
+    },
+    "animation": {
+      "type": "string",
+      "enum": ["idle", "blink", "hop", "talk", "nod", "gesture", "happy_bounce", "drink_milk", "drink", "eat", "sleep", "clean", "bathe", "study", "focus", "play", "smoke", "cigar", "breathe", "thinking", "responding", "crave", "evolve", "cuddle", "refuse"]
+    },
+    "intent": {
+      "type": "string",
+      "enum": ["idle", "consume_item", "sleep", "learn", "play", "clean", "seek_affection", "celebrate", "refuse_action"]
+    },
+    "need_hint": {
+      "type": "string",
+      "enum": ["none", "food", "sleep", "hygiene", "play", "learning", "affection", "craving"]
+    },
+    "memory_note": { "type": "string", "maxLength": 120 },
+    "safe_state_comment": {
+      "type": "string",
+      "enum": ["ok", "feeding_success", "sleeping_success", "cleaning_success", "learning_success", "invalid_stage_item", "overfed", "too_tired", "not_hungry", "fallback"]
+    }
+  },
+  "required": ["speech", "emotion", "animation", "intent", "need_hint", "memory_note", "safe_state_comment"]
+}
+

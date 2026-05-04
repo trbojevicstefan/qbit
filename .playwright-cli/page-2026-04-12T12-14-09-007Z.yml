@@ -1,0 +1,359 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]: Project Hatchling
+      - heading "Byteling Nursery" [level=1] [ref=e7]
+      - paragraph [ref=e8]: Local-first companion pet. Deterministic state. Warm personality.
+    - generic [ref=e9]:
+      - generic [ref=e12]: Backend connected
+      - generic [ref=e13]:
+        - generic [ref=e14]: Need
+        - strong [ref=e15]: Learning
+      - generic [ref=e16]:
+        - generic [ref=e17]: Temperament
+        - strong [ref=e18]: curious
+      - generic [ref=e19]:
+        - generic [ref=e20]: Stage
+        - strong [ref=e21]: Companion
+      - generic [ref=e22]:
+        - generic [ref=e23]: Care
+        - strong [ref=e24]: calling
+      - generic [ref=e25]:
+        - generic [ref=e26]: Speech cap
+        - strong [ref=e27]: 42 words
+      - generic [ref=e214]:
+        - generic [ref=e215]: Ollama
+        - strong [ref=e216]: per chat
+      - generic [ref=e28]:
+        - generic [ref=e29]: Model
+        - combobox "Model" [ref=e30]:
+          - option "Fallback rules"
+          - option "brainface-qwen:latest (local, 4.7B, Q4_K_M)"
+          - option "qwen3.5:4b (local, 4.7B, Q4_K_M)" [selected]
+          - option "batiai/qwen3.5-9b:q4 (local, 9.0B, Q4_K_M)"
+          - option "qwen3.5:9b (local, 9.7B, Q4_K_M)"
+          - option "gpt-oss:120b-cloud (cloud, 116.8B, MXFP4)"
+          - option "qwen3:14b (local, 14.8B, Q4_K_M)"
+      - button "Enable alerts" [ref=e31] [cursor=pointer]
+      - button "Sound on" [ref=e32] [cursor=pointer]
+      - button "Customize" [ref=e33] [cursor=pointer]
+      - group "Avatar version" [ref=e34]:
+        - button "Avatar V1" [ref=e35] [cursor=pointer]
+        - button "Avatar V2" [ref=e36] [cursor=pointer]
+  - generic [ref=e217]:
+    - strong [ref=e218]: Lesson spark
+    - text: Glimmer wants a lesson, project note, or idea to chew on.
+  - region "Care notifications" [ref=e219]:
+    - generic [ref=e220]:
+      - generic [ref=e221]: Qbit pings
+      - strong [ref=e222]: 1 active
+    - article [ref=e224]:
+      - generic [ref=e225]:
+        - generic [ref=e226]: now
+        - strong [ref=e227]: Lesson spark
+        - paragraph [ref=e228]: Glimmer wants a lesson, project note, or idea to chew on.
+      - button "Dismiss Lesson spark" [ref=e229] [cursor=pointer]: Dismiss
+  - main [ref=e37]:
+    - generic [ref=e38]:
+      - generic [ref=e39]:
+        - generic [ref=e40]:
+          - generic [ref=e41]: Pet ID pet_10a4e51cd7fc
+          - generic [ref=e42]: Session de192824fb8e
+          - generic [ref=e43]: Room Nursery
+          - generic [ref=e44]: Age ~14 years
+          - generic [ref=e45]: Growth companion-3
+          - generic [ref=e46]: Body hands, feet, cheek spots, hair, long arms, freckles, crest, branching crown
+        - heading "Glimmer level 14" [level=2] [ref=e230]:
+          - text: Glimmer
+          - generic [ref=e48]: level 14
+        - paragraph [ref=e49]: Stefan is caring for a companion hatchling with 100 trust and 100 mood.
+      - generic [ref=e50]:
+        - button "Click to pat Qbit. Double-click to get a tiny gesture. Drag items here to use them." [ref=e51] [cursor=pointer]
+        - generic:
+          - generic: Drinking
+      - generic "Inventory tray" [ref=e55]:
+        - generic [ref=e56]:
+          - generic [ref=e57]: Inventory
+          - strong [ref=e58]: Drag an item onto Glimmer
+        - generic [ref=e59]:
+          - button "Soft Bowl Meal" [ref=e231]:
+            - img [ref=e233]
+            - generic [ref=e237]:
+              - strong [ref=e238]: Soft Bowl
+              - generic [ref=e239]: Meal
+          - button "Fruit Snack Light bite" [ref=e240]:
+            - img [ref=e242]
+            - generic [ref=e248]:
+              - strong [ref=e249]: Fruit Snack
+              - generic [ref=e250]: Light bite
+          - button "Water Cup Hydrate" [ref=e251]:
+            - img [ref=e253]
+            - generic [ref=e257]:
+              - strong [ref=e258]: Water Cup
+              - generic [ref=e259]: Hydrate
+          - button "Toy Block Play" [ref=e260]:
+            - img [ref=e262]
+            - generic [ref=e266]:
+              - strong [ref=e267]: Toy Block
+              - generic [ref=e268]: Play
+          - button "Rubber Duck Bath play" [ref=e269]:
+            - img [ref=e271]
+            - generic [ref=e277]:
+              - strong [ref=e278]: Rubber Duck
+              - generic [ref=e279]: Bath play
+          - button "Soap Bubble Clean" [ref=e280]:
+            - img [ref=e282]
+            - generic [ref=e287]:
+              - strong [ref=e288]: Soap Bubble
+              - generic [ref=e289]: Clean
+          - button "Bubble Bath Deep clean" [ref=e290]:
+            - img [ref=e292]
+            - generic [ref=e297]:
+              - strong [ref=e298]: Bubble Bath
+              - generic [ref=e299]: Deep clean
+          - button "Soft Towel Gentle wipe" [ref=e300]:
+            - img [ref=e302]
+            - generic [ref=e306]:
+              - strong [ref=e307]: Soft Towel
+              - generic [ref=e308]: Gentle wipe
+          - button "Blanket Rest" [ref=e309]:
+            - img [ref=e311]
+            - generic [ref=e315]:
+              - strong [ref=e316]: Blanket
+              - generic [ref=e317]: Rest
+          - button "Weighted Blanket Deep rest" [ref=e318]:
+            - img [ref=e320]
+            - generic [ref=e326]:
+              - strong [ref=e327]: Weighted Blanket
+              - generic [ref=e328]: Deep rest
+          - button "Flash Card Teach" [ref=e329]:
+            - img [ref=e331]
+            - generic [ref=e335]:
+              - strong [ref=e336]: Flash Card
+              - generic [ref=e337]: Teach
+          - button "Story Book Memory" [ref=e338]:
+            - img [ref=e340]
+            - generic [ref=e346]:
+              - strong [ref=e347]: Story Book
+              - generic [ref=e348]: Memory
+          - button "Puzzle Piece Focus" [ref=e349]:
+            - img [ref=e351]
+            - generic [ref=e354]:
+              - strong [ref=e355]: Puzzle Piece
+              - generic [ref=e356]: Focus
+          - button "Idea Seed Think" [ref=e357]:
+            - img [ref=e359]
+            - generic [ref=e364]:
+              - strong [ref=e365]: Idea Seed
+              - generic [ref=e366]: Think
+          - button "Memory Journal Remember" [ref=e367]:
+            - img [ref=e369]
+            - generic [ref=e374]:
+              - strong [ref=e375]: Memory Journal
+              - generic [ref=e376]: Remember
+          - button "Study Desk Work mode" [ref=e377]:
+            - img [ref=e379]
+            - generic [ref=e384]:
+              - strong [ref=e385]: Study Desk
+              - generic [ref=e386]: Work mode
+          - button "Focus Timer Work window" [ref=e387]:
+            - img [ref=e389]
+            - generic [ref=e395]:
+              - strong [ref=e396]: Focus Timer
+              - generic [ref=e397]: Work window
+          - button "Tea Gentle focus" [ref=e398]:
+            - img [ref=e400]
+            - generic [ref=e405]:
+              - strong [ref=e406]: Tea
+              - generic [ref=e407]: Gentle focus
+          - button "Coffee Focus, tolerance" [ref=e408]:
+            - img [ref=e410]
+            - generic [ref=e415]:
+              - strong [ref=e416]: Coffee
+              - generic [ref=e417]: Focus, tolerance
+          - button "Espresso Sharp focus" [ref=e418]:
+            - img [ref=e420]
+            - generic [ref=e426]:
+              - strong [ref=e427]: Espresso
+              - generic [ref=e428]: Sharp focus
+          - button "Smoke Break Calms, hooks" [ref=e429]:
+            - img [ref=e431]
+            - generic [ref=e436]:
+              - strong [ref=e437]: Smoke Break
+              - generic [ref=e438]: Calms, hooks
+          - button "Breathing Break Reduce craving" [ref=e439]:
+            - img [ref=e441]
+            - generic [ref=e445]:
+              - strong [ref=e446]: Breathing Break
+              - generic [ref=e447]: Reduce craving
+          - button "Cigar Break Heavy ritual" [ref=e448]:
+            - img [ref=e450]
+            - generic [ref=e455]:
+              - strong [ref=e456]: Cigar Break
+              - generic [ref=e457]: Heavy ritual
+          - button "Heart Pat Comfort" [ref=e65]:
+            - img [ref=e67]
+            - generic [ref=e71]:
+              - strong [ref=e72]: Heart Pat
+              - generic [ref=e73]: Comfort
+      - generic [ref=e74]:
+        - generic [ref=e75]: Byteling says
+        - paragraph [ref=e76]: Water? Good. Thirsty after cigar. Need to drink now.
+        - generic [ref=e501]:
+          - generic [ref=e502]: emotion content
+          - generic [ref=e503]: animation drink
+          - generic [ref=e504]: intent consume_item
+          - generic [ref=e505]: source qwen3.5:4b
+          - generic [ref=e506]: 42 word cap
+      - generic [ref=e77]:
+        - generic [ref=e78]: Talk to Byteling
+        - generic [ref=e79]:
+          - textbox "Talk to Byteling" [ref=e80]:
+            - /placeholder: Say something short and warm...
+          - button "Send" [disabled] [ref=e81]
+        - paragraph [ref=e82]: Using qwen3.5:4b. Responses stay capped at 42 words for this level.
+    - complementary [ref=e83]:
+      - generic [ref=e84]:
+        - generic [ref=e85]:
+          - heading "Status" [level=3] [ref=e86]
+          - generic [ref=e87]: 39%
+        - generic [ref=e88]:
+          - generic [ref=e90]:
+            - generic [ref=e91]: Hunger
+            - generic [ref=e92]: 0%
+          - generic [ref=e96]:
+            - generic [ref=e97]: Energy
+            - generic [ref=e98]: 94%
+          - generic [ref=e102]:
+            - generic [ref=e103]: Hygiene
+            - generic [ref=e104]: 89%
+          - generic [ref=e108]:
+            - generic [ref=e109]: Mood
+            - generic [ref=e110]: 100%
+          - generic [ref=e114]:
+            - generic [ref=e115]: Curiosity
+            - generic [ref=e116]: 100%
+          - generic [ref=e120]:
+            - generic [ref=e121]: Trust
+            - generic [ref=e122]: 100%
+          - generic [ref=e460]:
+            - generic [ref=e461]: Craving
+            - generic [ref=e462]: 60%
+        - generic [ref=e124]:
+          - generic [ref=e125]: XP 48 / 122
+          - generic [ref=e126]: Next Sage Companion
+      - generic [ref=e127]:
+        - generic [ref=e128]:
+          - heading "Actions" [level=3] [ref=e129]
+          - generic [ref=e130]: Ready
+        - generic [ref=e131]:
+          - button "Feed Stage meal" [ref=e132] [cursor=pointer]:
+            - generic [ref=e133]: Fe
+            - generic [ref=e134]:
+              - generic [ref=e135]: Feed
+              - generic [ref=e136]: Stage meal
+          - button "Sleep Blanket" [ref=e137] [cursor=pointer]:
+            - generic [ref=e138]: Sl
+            - generic [ref=e139]:
+              - generic [ref=e140]: Sleep
+              - generic [ref=e141]: Blanket
+          - button "Clean Soap Bubble" [ref=e142] [cursor=pointer]:
+            - generic [ref=e143]: Cl
+            - generic [ref=e144]:
+              - generic [ref=e145]: Clean
+              - generic [ref=e146]: Soap Bubble
+          - button "Teach Flash Card" [ref=e147] [cursor=pointer]:
+            - generic [ref=e148]: Le
+            - generic [ref=e149]:
+              - generic [ref=e150]: Teach
+              - generic [ref=e151]: Flash Card
+          - button "Play Toy Block" [ref=e152] [cursor=pointer]:
+            - generic [ref=e153]: Pl
+            - generic [ref=e154]:
+              - generic [ref=e155]: Play
+              - generic [ref=e156]: Toy Block
+          - button "Pat Heart Pat" [ref=e157] [cursor=pointer]:
+            - generic [ref=e158]: Pa
+            - generic [ref=e159]:
+              - generic [ref=e160]: Pat
+              - generic [ref=e161]: Heart Pat
+          - button "Talk Say hello" [ref=e162] [cursor=pointer]:
+            - generic [ref=e163]: Ta
+            - generic [ref=e164]:
+              - generic [ref=e165]: Talk
+              - generic [ref=e166]: Say hello
+          - button "Items Rituals" [ref=e167] [cursor=pointer]:
+            - generic [ref=e168]: It
+            - generic [ref=e169]:
+              - generic [ref=e170]: Items
+              - generic [ref=e171]: Rituals
+        - generic [ref=e172]:
+          - generic [ref=e173]:
+            - strong [ref=e174]: Talk
+            - generic [ref=e175]: Pick a way to do it
+          - button "Round Earth Topic" [ref=e176] [cursor=pointer]:
+            - strong [ref=e177]: Round Earth
+            - generic [ref=e178]: Topic
+          - button "Computers Topic" [ref=e179] [cursor=pointer]:
+            - strong [ref=e180]: Computers
+            - generic [ref=e181]: Topic
+          - button "LangChain Topic" [ref=e182] [cursor=pointer]:
+            - strong [ref=e183]: LangChain
+            - generic [ref=e184]: Topic
+          - button "Say hello Use chat box" [ref=e185] [cursor=pointer]:
+            - strong [ref=e186]: Say hello
+            - generic [ref=e187]: Use chat box
+      - generic [ref=e188]:
+        - generic [ref=e189]:
+          - heading "Sessions" [level=3] [ref=e190]
+          - generic [ref=e191]: 1 saved
+        - generic [ref=e192]:
+          - button "Save version" [ref=e193] [cursor=pointer]
+          - generic [ref=e194]: Autosaves current session. Versions are manual checkpoints.
+        - button "Glimmer L14 Companion alive" [ref=e465] [cursor=pointer]:
+          - strong [ref=e466]: Glimmer
+          - generic [ref=e467]: L14 Companion alive
+        - generic [ref=e197]:
+          - generic [ref=e198]: Recent versions
+          - button "Glimmer L8 Toddler saved 2:39 AM" [ref=e468] [cursor=pointer]:
+            - strong [ref=e469]: Glimmer
+            - generic [ref=e470]: L8 Toddler saved 2:39 AM
+    - generic [ref=e200]:
+      - generic [ref=e201]:
+        - heading "Memory" [level=3] [ref=e202]
+        - generic [ref=e203]: 12 events in this view
+      - generic [ref=e204]:
+        - generic [ref=e205]:
+          - generic [ref=e206]: Latest note
+          - paragraph [ref=e207]: Water steadied the hatchling without adding stimulant tolerance.
+        - list [ref=e208]:
+          - listitem [ref=e507]:
+            - generic [ref=e508]:
+              - strong [ref=e509]: Used water cup
+              - generic [ref=e510]: 2:14 PM
+            - paragraph [ref=e511]: Water steadied the hatchling without adding stimulant tolerance.
+          - listitem [ref=e471]:
+            - generic [ref=e472]:
+              - strong [ref=e473]: Unknown item used
+              - generic [ref=e474]: 2:00 PM
+            - paragraph [ref=e475]: Item 'fruit_snack' is not recognized.
+          - listitem [ref=e476]:
+            - generic [ref=e477]:
+              - strong [ref=e478]: Not hungry yet
+              - generic [ref=e479]: 2:00 PM
+            - paragraph [ref=e480]: The hatchling is already settled and does not want food right now.
+          - listitem [ref=e481]:
+            - generic [ref=e482]:
+              - strong [ref=e483]: Listened to the player
+              - generic [ref=e484]: 1:59 PM
+            - paragraph [ref=e485]: The hatchling nodded, moved its mouth, and gestured with both hands.
+          - listitem [ref=e486]:
+            - generic [ref=e487]:
+              - strong [ref=e488]: Shared a comforting pat
+              - generic [ref=e489]: 1:59 PM
+            - paragraph [ref=e490]: The hatchling settled into the attention.
+          - listitem [ref=e491]:
+            - generic [ref=e492]:
+              - strong [ref=e493]: Used soft food bowl
+              - generic [ref=e494]: 1:59 PM
+            - paragraph [ref=e495]: Glimmer responded to soft food bowl.

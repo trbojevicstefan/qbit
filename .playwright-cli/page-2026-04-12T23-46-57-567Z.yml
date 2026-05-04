@@ -1,0 +1,247 @@
+- generic [ref=e3]:
+  - img [ref=e4]
+  - banner [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - img [ref=e9]
+        - generic [ref=e21]:
+          - heading "BYTELING_OS.ARCADE" [level=1] [ref=e22]
+          - generic [ref=e23]:
+            - generic [ref=e24]: PET GLIMMER
+            - generic [ref=e25]: LVL 15
+            - generic [ref=e26]: STAGE COMPANION
+            - generic [ref=e27]: NEED NUTRIENT
+            - generic [ref=e28]: CARE URGENT
+      - generic [ref=e29]:
+        - generic [ref=e30]:
+          - generic [ref=e31]: LLM MODE
+          - generic [ref=e32]: OLLAMA ACTIVE
+        - generic [ref=e33]:
+          - generic [ref=e34]: LAST SOURCE
+          - generic [ref=e35]: RULES FALLBACK (QWEN3.5:4B)
+        - generic [ref=e36]:
+          - generic [ref=e37]: MODEL PICKER
+          - combobox "MODEL PICKER" [ref=e38]:
+            - option "Fallback rules"
+            - option "brainface-qwen:latest 4.7B"
+            - option "qwen3.5:4b 4.7B" [selected]
+            - option "batiai/qwen3.5-9b:q4 9.0B"
+            - option "qwen3.5:9b 9.7B"
+            - option "gpt-oss:120b-cloud 116.8B cloud"
+            - option "qwen3:14b 14.8B"
+        - button "SETTINGS" [active] [ref=e39]:
+          - img [ref=e40]
+          - generic [ref=e43]: SETTINGS
+    - generic [ref=e44]:
+      - generic [ref=e45]:
+        - generic [ref=e46]: XP
+        - generic [ref=e47]: 86/130
+      - generic [ref=e48]:
+        - generic [ref=e49]: FOCUS
+        - generic [ref=e50]: 52%
+      - generic [ref=e51]:
+        - generic [ref=e52]: TRUST
+        - generic [ref=e53]: 100%
+  - main [ref=e55]:
+    - complementary [ref=e56]:
+      - generic [ref=e58]:
+        - generic [ref=e59]:
+          - img [ref=e60]
+          - generic [ref=e62]: SATIETY
+        - generic [ref=e63]: 16%
+      - generic [ref=e76]:
+        - generic [ref=e77]:
+          - img [ref=e78]
+          - generic [ref=e80]: ENERGY
+        - generic [ref=e81]: 38%
+      - generic [ref=e94]:
+        - generic [ref=e95]:
+          - img [ref=e96]
+          - generic [ref=e99]: HYGIENE
+        - generic [ref=e100]: 75%
+      - generic [ref=e113]:
+        - generic [ref=e114]:
+          - img [ref=e115]
+          - generic [ref=e117]: MOOD
+        - generic [ref=e118]: 100%
+      - generic [ref=e130]:
+        - generic [ref=e131]:
+          - generic [ref=e132]: HEALTH
+          - generic [ref=e133]: 66%
+        - generic [ref=e134]:
+          - generic [ref=e135]: CURIOUS
+          - generic [ref=e136]: 100%
+        - generic [ref=e137]:
+          - generic [ref=e138]: VOCAB
+          - generic [ref=e139]: "34"
+        - generic [ref=e140]:
+          - generic [ref=e141]: KNOW
+          - generic [ref=e142]: "45"
+        - generic [ref=e143]:
+          - generic [ref=e144]: BOND
+          - generic [ref=e145]: "57"
+        - generic [ref=e146]:
+          - generic [ref=e147]: CRAVE
+          - generic [ref=e148]: 88%
+      - generic [ref=e149]:
+        - generic [ref=e150]: SYSTEM_LOGS
+        - generic [ref=e151]:
+          - generic [ref=e152]:
+            - generic [ref=e153]: "[01:42 AM]"
+            - generic [ref=e154]: USED HEART PAT
+          - generic [ref=e155]:
+            - generic [ref=e156]: "[01:42 AM]"
+            - generic [ref=e157]: LEARNED SOMETHING NEW
+          - generic [ref=e158]:
+            - generic [ref=e159]: "[01:41 AM]"
+            - generic [ref=e160]: LEARNED SOMETHING NEW
+          - generic [ref=e161]:
+            - generic [ref=e162]: "[01:38 AM]"
+            - generic [ref=e163]: USED HEART PAT
+          - generic [ref=e164]:
+            - generic [ref=e165]: "[01:35 AM]"
+            - generic [ref=e166]: USED HEART PAT
+          - generic [ref=e167]:
+            - generic [ref=e168]: "[01:14 AM]"
+            - generic [ref=e169]: USED HEART PAT
+    - generic [ref=e170]:
+      - button "NURSERY COMPANION sad 🍙 Used water cup | Used flash card | Used heart pat | Listened to the player | Learned something new URGENT FOOD" [ref=e274]:
+        - generic [ref=e172]:
+          - generic [ref=e173]: NURSERY
+          - generic [ref=e174]: COMPANION
+        - generic: sad
+        - generic [ref=e175]:
+          - generic:
+            - generic: 🍙
+            - generic:
+              - generic: Used water cup | Used flash card | Used heart pat | Listened to the player | Learned something new
+          - img [ref=e177]
+        - generic:
+          - generic: URGENT
+          - generic: FOOD
+      - generic [ref=e214]:
+        - generic [ref=e215]:
+          - generic [ref=e216]: BYTELING RESPONSE
+          - paragraph [ref=e217]: Used water cup | Used flash card | Used heart pat | Listened to the player | Learned something new
+          - generic [ref=e218]:
+            - generic [ref=e219]: EMOTION SAD
+            - generic [ref=e220]: ANIM BLINK
+            - generic [ref=e221]: SOURCE RULES FALLBACK (QWEN3.5:4B)
+        - generic [ref=e222]:
+          - generic [ref=e223]: TRAINING NOTE
+          - textbox "Teach project context, player goals, or a short lesson..." [ref=e224]
+          - button "RUN GENERIC TRAIN" [ref=e225]
+      - generic [ref=e226]:
+        - generic [ref=e227]: ">"
+        - textbox "MESSAGE QWEN3.5:4B..." [ref=e273]
+        - button "TRANSMIT" [disabled] [ref=e229]
+  - contentinfo [ref=e230]:
+    - button "FEED NUTRIENT 1" [ref=e231]:
+      - img [ref=e233]
+      - generic [ref=e235]: FEED
+      - generic [ref=e236]: NUTRIENT
+      - generic: "1"
+    - button "WASH RESET 2" [ref=e237]:
+      - img [ref=e239]
+      - generic [ref=e242]: WASH
+      - generic [ref=e243]: RESET
+      - generic: "2"
+    - button "PET BOND 3" [ref=e244]:
+      - img [ref=e246]
+      - generic [ref=e248]: PET
+      - generic [ref=e249]: BOND
+      - generic: "3"
+    - button "PLAY FUN 4" [ref=e250]:
+      - img [ref=e252]
+      - generic [ref=e255]: PLAY
+      - generic [ref=e256]: FUN
+      - generic: "4"
+    - button "TRAIN XP 5" [ref=e257]:
+      - img [ref=e259]
+      - generic [ref=e261]: TRAIN
+      - generic [ref=e262]: XP
+      - generic: "5"
+    - button "REST RECOVER 6" [ref=e263]:
+      - img [ref=e265]
+      - generic [ref=e267]: REST
+      - generic [ref=e268]: RECOVER
+      - generic: "6"
+    - generic [ref=e269]:
+      - generic [ref=e270]: PET + LLM LINK
+      - generic [ref=e271]: ALL ACTIONS ROUTE THROUGH QWEN3.5:4B
+  - generic [ref=e280]:
+    - generic [ref=e281]:
+      - generic [ref=e282]:
+        - generic [ref=e283]: SYSTEM SETTINGS
+        - generic [ref=e284]: Customization, sessions, growth lab, and debug controls live here now.
+      - button "×" [ref=e285]
+    - generic [ref=e286]:
+      - generic [ref=e287]:
+        - generic [ref=e288]:
+          - button "profile" [ref=e289]
+          - button "system" [ref=e290]
+          - button "sessions" [ref=e291]
+          - button "growth" [ref=e292]
+        - generic [ref=e293]:
+          - generic [ref=e294]: CURRENT
+          - generic [ref=e295]: GLIMMER | COMPANION | MODEL QWEN3.5:4B
+      - generic [ref=e297]:
+        - generic [ref=e298]:
+          - generic [ref=e299]: PET PROFILE
+          - generic [ref=e300]:
+            - generic [ref=e301]:
+              - text: Pet name
+              - textbox "Pet name" [ref=e302]: Glimmer
+            - generic [ref=e303]:
+              - text: Player name
+              - textbox "Player name" [ref=e304]: Stefan
+            - generic [ref=e305]:
+              - text: Player role
+              - textbox "Player role" [ref=e306]: Boss
+            - generic [ref=e307]:
+              - text: Business role
+              - textbox "Business role" [ref=e308]: CEO
+            - generic [ref=e309]:
+              - text: Company
+              - textbox "Company" [ref=e310]: Qbit
+            - generic [ref=e311]:
+              - text: Project
+              - textbox "Project" [ref=e312]: qbit
+        - generic [ref=e313]:
+          - generic [ref=e314]: VISUALS
+          - generic [ref=e315]:
+            - generic [ref=e316]:
+              - text: Body color
+              - textbox "Body color" [ref=e317]: "#bf8645"
+            - generic [ref=e318]:
+              - text: Eye shape
+              - combobox "Eye shape" [ref=e319]:
+                - option "Round" [selected]
+                - option "Sleepy"
+                - option "Spark"
+                - option "Soft"
+          - generic [ref=e320]:
+            - button [ref=e321]
+            - button [ref=e322]
+            - button [ref=e323]
+            - button [ref=e324]
+            - button [ref=e325]
+            - button [ref=e326]
+            - button [ref=e327]
+            - button [ref=e328]
+          - generic [ref=e329]:
+            - generic [ref=e330]:
+              - text: Renderer
+              - combobox "Renderer" [ref=e331]:
+                - option "Final pixel shell" [selected]
+                - option "Bio avatar fallback"
+            - generic [ref=e332]:
+              - text: Costume
+              - combobox "Costume" [ref=e333]:
+                - option "none" [selected]
+                - option "wizard"
+                - option "ninja"
+                - option "astronaut"
+          - generic [ref=e334]:
+            - button "SAVE PROFILE" [ref=e335]
+            - button "START NEW EGG" [ref=e336]

@@ -1,0 +1,412 @@
+- generic [ref=e3]:
+  - img [ref=e4]
+  - banner [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - img [ref=e9]
+        - generic [ref=e21]:
+          - heading "BYTELING_OS.ARCADE" [level=1] [ref=e22]
+          - generic [ref=e23]:
+            - generic [ref=e24]: PET GLIMMER
+            - generic [ref=e25]: LVL 15
+            - generic [ref=e26]: STAGE COMPANION
+            - generic [ref=e27]: NEED CRAVING
+            - generic [ref=e28]: CARE URGENT
+      - generic [ref=e29]:
+        - generic [ref=e30]:
+          - generic [ref=e31]: LLM MODE
+          - generic [ref=e32]: OLLAMA ACTIVE
+        - generic [ref=e33]:
+          - generic [ref=e34]: LAST SOURCE
+          - generic [ref=e35]: QWEN3.5:4B
+        - generic [ref=e36]:
+          - generic [ref=e37]: MODEL PICKER
+          - combobox "MODEL PICKER" [ref=e38]:
+            - option "Fallback rules"
+            - option "brainface-qwen:latest 4.7B"
+            - option "qwen3.5:4b 4.7B" [selected]
+            - option "batiai/qwen3.5-9b:q4 9.0B"
+            - option "qwen3.5:9b 9.7B"
+            - option "gpt-oss:120b-cloud 116.8B cloud"
+            - option "qwen3:14b 14.8B"
+        - button "SETTINGS" [active] [ref=e39]:
+          - img [ref=e40]
+          - generic [ref=e43]: SETTINGS
+    - generic [ref=e44]:
+      - generic [ref=e45]:
+        - generic [ref=e46]: XP
+        - generic [ref=e47]: 62/130
+      - generic [ref=e48]:
+        - generic [ref=e49]: MEMORY
+        - generic [ref=e50]: Listened to the player
+      - generic [ref=e51]:
+        - generic [ref=e52]: FOCUS
+        - generic [ref=e53]: 74%
+      - generic [ref=e54]:
+        - generic [ref=e55]: TRUST
+        - generic [ref=e56]: 100%
+  - generic [ref=e493]: Listened to the player
+  - main [ref=e58]:
+    - complementary [ref=e59]:
+      - generic [ref=e61]:
+        - generic [ref=e62]:
+          - img [ref=e63]
+          - generic [ref=e65]: SATIETY
+        - generic [ref=e66]: 32%
+      - generic [ref=e69]:
+        - generic [ref=e70]:
+          - img [ref=e71]
+          - generic [ref=e73]: ENERGY
+        - generic [ref=e74]: 46%
+      - generic [ref=e77]:
+        - generic [ref=e78]:
+          - img [ref=e79]
+          - generic [ref=e82]: HYGIENE
+        - generic [ref=e83]: 75%
+      - generic [ref=e86]:
+        - generic [ref=e87]:
+          - img [ref=e88]
+          - generic [ref=e90]: MOOD
+        - generic [ref=e91]: 97%
+      - generic [ref=e93]:
+        - generic [ref=e94]:
+          - generic [ref=e95]: HEALTH
+          - generic [ref=e96]: 66%
+        - generic [ref=e97]:
+          - generic [ref=e98]: CURIOUS
+          - generic [ref=e99]: 100%
+        - generic [ref=e100]:
+          - generic [ref=e101]: VOCAB
+          - generic [ref=e102]: "32"
+        - generic [ref=e103]:
+          - generic [ref=e104]: KNOW
+          - generic [ref=e105]: "43"
+        - generic [ref=e106]:
+          - generic [ref=e107]: BOND
+          - generic [ref=e108]: "53"
+        - generic [ref=e109]:
+          - generic [ref=e110]: CRAVE
+          - generic [ref=e111]: 88%
+      - generic [ref=e112]:
+        - generic [ref=e113]: SYSTEM_LOGS
+        - generic [ref=e114]:
+          - generic [ref=e494]:
+            - generic [ref=e495]: "[01:13 AM]"
+            - generic [ref=e496]: LISTENED TO THE PLAYER
+          - generic [ref=e115]:
+            - generic [ref=e116]: "[12:58 AM]"
+            - generic [ref=e117]: USED HEART PAT
+          - generic [ref=e118]:
+            - generic [ref=e119]: "[12:54 AM]"
+            - generic [ref=e120]: USED FLASH CARD
+          - generic [ref=e121]:
+            - generic [ref=e122]: "[12:54 AM]"
+            - generic [ref=e123]: USED WATER CUP
+          - generic [ref=e124]:
+            - generic [ref=e125]: "[12:54 AM]"
+            - generic [ref=e126]: USED HEART PAT
+          - generic [ref=e127]:
+            - generic [ref=e128]: "[12:43 AM]"
+            - generic [ref=e129]: USED STORY BOOK
+    - generic [ref=e133]:
+      - button "NURSERY COMPANION 💢 hello Stefan! my chest feels tight again... smoke break was too long ago... URGENT CRAVING" [ref=e504]:
+        - generic [ref=e135]:
+          - generic [ref=e136]: NURSERY
+          - generic [ref=e137]: COMPANION
+        - generic [ref=e138]:
+          - generic:
+            - generic: 💢
+            - generic:
+              - generic: hello Stefan! my chest feels tight again... smoke break was too long ago...
+          - img [ref=e140]
+        - generic:
+          - generic: URGENT
+          - generic: CRAVING
+      - generic [ref=e165]:
+        - generic [ref=e166]:
+          - generic [ref=e167]: BYTELING RESPONSE
+          - paragraph [ref=e168]: hello Stefan! my chest feels tight again... smoke break was too long ago...
+          - generic [ref=e169]:
+            - generic [ref=e170]: EMOTION SICK
+            - generic [ref=e171]: ANIM CRAVE
+            - generic [ref=e172]: SOURCE QWEN3.5:4B
+        - generic [ref=e173]:
+          - generic [ref=e174]: TRAINING NOTE
+          - textbox "Teach project context, player goals, or a short lesson..." [ref=e175]
+          - button "RUN GENERIC TRAIN" [ref=e176]
+      - generic [ref=e177]:
+        - generic [ref=e178]: ">"
+        - textbox "MESSAGE QWEN3.5:4B..." [ref=e478]: second ping
+        - button "TRANSMIT" [ref=e503]
+    - complementary [ref=e181]:
+      - generic [ref=e182]:
+        - generic [ref=e183]: ITEM LIBRARY
+        - generic [ref=e184]: Every unlocked item still routes through the backend item system, with the selected Ollama model attached when active.
+      - textbox "Search items..." [ref=e185]
+      - generic [ref=e186]:
+        - button "all" [ref=e187]
+        - button "feed" [ref=e188]
+        - button "clean" [ref=e189]
+        - button "play" [ref=e190]
+        - button "rest" [ref=e191]
+        - button "learn" [ref=e192]
+        - button "focus" [ref=e193]
+        - button "ritual" [ref=e194]
+        - button "bond" [ref=e195]
+        - button "care" [ref=e196]
+      - generic [ref=e197]:
+        - button "HEART PAT Pure affection and trust-building. BOND AFFECTION PLAY NONE" [ref=e198]:
+          - generic [ref=e203]:
+            - generic [ref=e204]: HEART PAT
+            - generic [ref=e205]: Pure affection and trust-building.
+            - generic [ref=e206]:
+              - generic [ref=e207]: BOND
+              - generic [ref=e208]: AFFECTION
+              - generic [ref=e209]: PLAY
+              - generic [ref=e210]: NONE
+        - button "MILK BOTTLE A gentle infant feed with a comfort bonus. FEED FOOD" [ref=e211]:
+          - generic [ref=e217]:
+            - generic [ref=e218]: MILK BOTTLE
+            - generic [ref=e219]: A gentle infant feed with a comfort bonus.
+            - generic [ref=e220]:
+              - generic [ref=e221]: FEED
+              - generic [ref=e222]: FOOD
+        - button "BLANKET Basic rest and comfort for early growth. REST SLEEP AFFECTION" [ref=e223]:
+          - generic [ref=e228]:
+            - generic [ref=e229]: BLANKET
+            - generic [ref=e230]: Basic rest and comfort for early growth.
+            - generic [ref=e231]:
+              - generic [ref=e232]: REST
+              - generic [ref=e233]: SLEEP
+              - generic [ref=e234]: AFFECTION
+        - button "✦ RATTLE Early sensory play for infant stages. PLAY PLAY" [ref=e235]:
+          - generic [ref=e237]: ✦
+          - generic [ref=e238]:
+            - generic [ref=e239]: RATTLE
+            - generic [ref=e240]: Early sensory play for infant stages.
+            - generic [ref=e241]:
+              - generic [ref=e242]: PLAY
+              - generic [ref=e243]: PLAY
+        - button "SOFT FOOD BOWL A proper meal once the pet grows past infancy. FEED FOOD" [ref=e244]:
+          - generic [ref=e249]:
+            - generic [ref=e250]: SOFT FOOD BOWL
+            - generic [ref=e251]: A proper meal once the pet grows past infancy.
+            - generic [ref=e252]:
+              - generic [ref=e253]: FEED
+              - generic [ref=e254]: FOOD
+        - button "TOY BLOCK Fast play and curiosity gain. PLAY PLAY AFFECTION" [ref=e255]:
+          - generic [ref=e260]:
+            - generic [ref=e261]: TOY BLOCK
+            - generic [ref=e262]: Fast play and curiosity gain.
+            - generic [ref=e263]:
+              - generic [ref=e264]: PLAY
+              - generic [ref=e265]: PLAY
+              - generic [ref=e266]: AFFECTION
+        - button "SOAP BUBBLE Quick clean with a playful feel. CLEAN HYGIENE" [ref=e267]:
+          - generic [ref=e273]:
+            - generic [ref=e274]: SOAP BUBBLE
+            - generic [ref=e275]: Quick clean with a playful feel.
+            - generic [ref=e276]:
+              - generic [ref=e277]: CLEAN
+              - generic [ref=e278]: HYGIENE
+        - button "FLASH CARD Simple structured study for learner stages. LEARN LEARNING" [ref=e279]:
+          - generic [ref=e284]:
+            - generic [ref=e285]: FLASH CARD
+            - generic [ref=e286]: Simple structured study for learner stages.
+            - generic [ref=e287]:
+              - generic [ref=e288]: LEARN
+              - generic [ref=e289]: LEARNING
+        - button "STORY BOOK Narrative learning with a softer tone. LEARN LEARNING AFFECTION" [ref=e290]:
+          - generic [ref=e297]:
+            - generic [ref=e298]: STORY BOOK
+            - generic [ref=e299]: Narrative learning with a softer tone.
+            - generic [ref=e300]:
+              - generic [ref=e301]: LEARN
+              - generic [ref=e302]: LEARNING
+              - generic [ref=e303]: AFFECTION
+        - button "PUZZLE PIECE Pattern-solving that boosts focus. LEARN LEARNING" [ref=e304]:
+          - generic [ref=e308]:
+            - generic [ref=e309]: PUZZLE PIECE
+            - generic [ref=e310]: Pattern-solving that boosts focus.
+            - generic [ref=e311]:
+              - generic [ref=e312]: LEARN
+              - generic [ref=e313]: LEARNING
+        - button "COFFEE CUP Bigger focus lift with tolerance cost. FOCUS LEARNING" [ref=e314]:
+          - generic [ref=e320]:
+            - generic [ref=e321]: COFFEE CUP
+            - generic [ref=e322]: Bigger focus lift with tolerance cost.
+            - generic [ref=e323]:
+              - generic [ref=e324]: FOCUS
+              - generic [ref=e325]: LEARNING
+        - button "SMOKE BREAK Relieves tension but deepens the habit. RITUAL CRAVING" [ref=e326]:
+          - generic [ref=e332]:
+            - generic [ref=e333]: SMOKE BREAK
+            - generic [ref=e334]: Relieves tension but deepens the habit.
+            - generic [ref=e335]:
+              - generic [ref=e336]: RITUAL
+              - generic [ref=e337]: CRAVING
+        - button "MEMORY JOURNAL Connects learning with shared history. LEARN LEARNING AFFECTION" [ref=e338]:
+          - generic [ref=e344]:
+            - generic [ref=e345]: MEMORY JOURNAL
+            - generic [ref=e346]: Connects learning with shared history.
+            - generic [ref=e347]:
+              - generic [ref=e348]: LEARN
+              - generic [ref=e349]: LEARNING
+              - generic [ref=e350]: AFFECTION
+        - button "STUDY DESK Focused work mode for companion stages. LEARN LEARNING" [ref=e351]:
+          - generic [ref=e357]:
+            - generic [ref=e358]: STUDY DESK
+            - generic [ref=e359]: Focused work mode for companion stages.
+            - generic [ref=e360]:
+              - generic [ref=e361]: LEARN
+              - generic [ref=e362]: LEARNING
+        - button "ESPRESSO SHOT Sharp burst of work energy for companions. FOCUS LEARNING" [ref=e363]:
+          - generic [ref=e370]:
+            - generic [ref=e371]: ESPRESSO SHOT
+            - generic [ref=e372]: Sharp burst of work energy for companions.
+            - generic [ref=e373]:
+              - generic [ref=e374]: FOCUS
+              - generic [ref=e375]: LEARNING
+        - button "CIGAR BREAK A heavier ritual with a stronger downside. RITUAL CRAVING" [ref=e376]:
+          - generic [ref=e382]:
+            - generic [ref=e383]: CIGAR BREAK
+            - generic [ref=e384]: A heavier ritual with a stronger downside.
+            - generic [ref=e385]:
+              - generic [ref=e386]: RITUAL
+              - generic [ref=e387]: CRAVING
+        - button "BREATHING BREAK A healthier way to ride out cravings. RITUAL CRAVING SLEEP" [ref=e388]:
+          - generic [ref=e393]:
+            - generic [ref=e394]: BREATHING BREAK
+            - generic [ref=e395]: A healthier way to ride out cravings.
+            - generic [ref=e396]:
+              - generic [ref=e397]: RITUAL
+              - generic [ref=e398]: CRAVING
+              - generic [ref=e399]: SLEEP
+        - button "FOCUS TIMER A clean work interval with a strong focus bump. FOCUS LEARNING" [ref=e400]:
+          - generic [ref=e407]:
+            - generic [ref=e408]: FOCUS TIMER
+            - generic [ref=e409]: A clean work interval with a strong focus bump.
+            - generic [ref=e410]:
+              - generic [ref=e411]: FOCUS
+              - generic [ref=e412]: LEARNING
+        - button "WEIGHTED BLANKET Deep rest for older forms. REST SLEEP CRAVING" [ref=e413]:
+          - generic [ref=e420]:
+            - generic [ref=e421]: WEIGHTED BLANKET
+            - generic [ref=e422]: Deep rest for older forms.
+            - generic [ref=e423]:
+              - generic [ref=e424]: REST
+              - generic [ref=e425]: SLEEP
+              - generic [ref=e426]: CRAVING
+      - generic [ref=e427]:
+        - generic [ref=e428]: LATEST MEMORY
+        - generic [ref=e429]: The hatchling nodded, moved its mouth, and gestured with both hands.
+  - contentinfo [ref=e430]:
+    - button "FEED NUTRIENT 1" [ref=e431]:
+      - img [ref=e433]
+      - generic [ref=e435]: FEED
+      - generic [ref=e436]: NUTRIENT
+      - generic: "1"
+    - button "WASH RESET 2" [ref=e437]:
+      - img [ref=e439]
+      - generic [ref=e442]: WASH
+      - generic [ref=e443]: RESET
+      - generic: "2"
+    - button "PET BOND 3" [ref=e444]:
+      - img [ref=e446]
+      - generic [ref=e448]: PET
+      - generic [ref=e449]: BOND
+      - generic: "3"
+    - button "PLAY FUN 4" [ref=e450]:
+      - img [ref=e452]
+      - generic [ref=e455]: PLAY
+      - generic [ref=e456]: FUN
+      - generic: "4"
+    - button "TRAIN XP 5" [ref=e457]:
+      - img [ref=e459]
+      - generic [ref=e461]: TRAIN
+      - generic [ref=e462]: XP
+      - generic: "5"
+    - button "REST RECOVER 6" [ref=e463]:
+      - img [ref=e465]
+      - generic [ref=e467]: REST
+      - generic [ref=e468]: RECOVER
+      - generic: "6"
+    - generic [ref=e469]:
+      - generic [ref=e470]: PET + LLM LINK
+      - generic [ref=e471]: ALL ACTIONS ROUTE THROUGH QWEN3.5:4B
+  - generic [ref=e521]:
+    - generic [ref=e522]:
+      - generic [ref=e523]:
+        - generic [ref=e524]: SYSTEM SETTINGS
+        - generic [ref=e525]: Customization, sessions, growth lab, and debug controls live here now.
+      - button "×" [ref=e526]
+    - generic [ref=e527]:
+      - generic [ref=e528]:
+        - generic [ref=e529]:
+          - button "profile" [ref=e530]
+          - button "system" [ref=e531]
+          - button "sessions" [ref=e532]
+          - button "growth" [ref=e533]
+        - generic [ref=e534]:
+          - generic [ref=e535]: CURRENT
+          - generic [ref=e536]: GLIMMER | COMPANION | MODEL QWEN3.5:4B
+      - generic [ref=e538]:
+        - generic [ref=e539]:
+          - generic [ref=e540]: PET PROFILE
+          - generic [ref=e541]:
+            - generic [ref=e542]:
+              - text: Pet name
+              - textbox "Pet name" [ref=e543]: Glimmer
+            - generic [ref=e544]:
+              - text: Player name
+              - textbox "Player name" [ref=e545]: Stefan
+            - generic [ref=e546]:
+              - text: Player role
+              - textbox "Player role" [ref=e547]: Boss
+            - generic [ref=e548]:
+              - text: Business role
+              - textbox "Business role" [ref=e549]: CEO
+            - generic [ref=e550]:
+              - text: Company
+              - textbox "Company" [ref=e551]: Qbit
+            - generic [ref=e552]:
+              - text: Project
+              - textbox "Project" [ref=e553]: qbit
+        - generic [ref=e554]:
+          - generic [ref=e555]: VISUALS
+          - generic [ref=e556]:
+            - generic [ref=e557]:
+              - text: Body color
+              - textbox "Body color" [ref=e558]: "#bf8645"
+            - generic [ref=e559]:
+              - text: Eye shape
+              - combobox "Eye shape" [ref=e560]:
+                - option "Round" [selected]
+                - option "Sleepy"
+                - option "Spark"
+                - option "Soft"
+          - generic [ref=e561]:
+            - button [ref=e562]
+            - button [ref=e563]
+            - button [ref=e564]
+            - button [ref=e565]
+            - button [ref=e566]
+            - button [ref=e567]
+            - button [ref=e568]
+            - button [ref=e569]
+          - generic [ref=e570]:
+            - generic [ref=e571]:
+              - text: Renderer
+              - combobox "Renderer" [ref=e572]:
+                - option "Final pixel shell" [selected]
+                - option "Bio avatar fallback"
+            - generic [ref=e573]:
+              - text: Costume
+              - combobox "Costume" [ref=e574]:
+                - option "none" [selected]
+                - option "wizard"
+                - option "ninja"
+                - option "astronaut"
+          - generic [ref=e575]:
+            - button "SAVE PROFILE" [ref=e576]
+            - button "START NEW EGG" [ref=e577]

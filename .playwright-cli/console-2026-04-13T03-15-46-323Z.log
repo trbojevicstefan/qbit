@@ -1,0 +1,7 @@
+[      51ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:4175/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:21548
+[   74543ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:4175/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:21548
+[   74571ms] [ERROR] Access to fetch at 'http://127.0.0.1:8002/api/pet/wake' from origin 'http://127.0.0.1:4175' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://127.0.0.1:4175/:0
+[   74571ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://127.0.0.1:8002/api/pet/wake:0
+[   74826ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:4175/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:21548
+[  135324ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:4175/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:21548
+[  185303ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:4175/node_modules/.vite/deps/chunk-BCXODTBQ.js?v=d043bb6b:21548

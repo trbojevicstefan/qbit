@@ -1,0 +1,27 @@
+INFO:     127.0.0.1:65311 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1726 - "OPTIONS /api/pet/wake HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:51314 - "OPTIONS /api/pet/memory HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:20745 - "OPTIONS /api/pet/wake HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:19089 - "OPTIONS /api/pet/memory HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:7896 - "OPTIONS /api/pet/wake HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:7121 - "OPTIONS /api/pet/memory HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:40095 - "OPTIONS /api/pet/wake HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:35947 - "OPTIONS /api/pet/wake HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:12578 - "OPTIONS /api/pet/memory HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:35241 - "OPTIONS /api/pet/memory HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:35241 - "OPTIONS /api/pet/wake HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:12578 - "OPTIONS /api/pet/memory HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:40095 - "OPTIONS /api/pet/wake HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:37526 - "OPTIONS /api/pet/memory HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:63586 - "OPTIONS /api/pet/wake HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:45779 - "OPTIONS /api/pet/memory HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:1746 - "OPTIONS /api/pet/wake HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:49788 - "OPTIONS /api/pet/memory HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:21165 - "OPTIONS /api/pet/wake HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:24947 - "OPTIONS /api/pet/memory HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:13700 - "OPTIONS /api/pet/wake HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:17503 - "OPTIONS /api/pet/memory HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:4137 - "OPTIONS /api/pet/wake HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:4972 - "OPTIONS /api/pet/memory HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:64090 - "OPTIONS /api/pet/wake HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:33909 - "OPTIONS /api/pet/memory HTTP/1.1" 400 Bad Request
